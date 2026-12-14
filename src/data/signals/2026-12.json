@@ -2,6 +2,292 @@
  "month": "2026-12",
  "signals": [
   {
+   "id": "sig-ceb901d",
+   "date": "2026-12-14",
+   "source": "CNN",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZFNlZGgxMzNnVk5GaFlzTnJXdTh5UXFBajJYWmxqTW1JNjRoVWhjT1k0aTNHdmJZT3NPRFI2VmQ1eVA0VmxkTWNfa0ptZnltUERLN3hJdzhPUUpuTTJDS3dwRHdjcHhEYkY0SVBzdWpmZHIwYU16T1lJU0dpTVZDLUJFY1RKQlE?oc=5",
+   "title": "Pelosi says her successor Hakeem Jeffries is ‘destined for greatness’ - CNN",
+   "people": [
+    "jeffries",
+    "pelosi"
+   ],
+   "pair": [
+    "jeffries",
+    "pelosi"
+   ],
+   "polarity": "ally",
+   "confidence": 0.95,
+   "summary_en": "Pelosi praises Jeffries as destined for greatness.",
+   "summary_ko": "펠로시가 제프리스를 '위대함이 예정된 사람'이라 칭찬했다.",
+   "classified": true
+  },
+  {
+   "id": "sig-99137e62",
+   "date": "2026-12-14",
+   "source": "The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb21Fa1FlVUt0OFlTSVBsYzdqYUpXaW90aE53eDctM2NTcEhyYkZJUHlSQkdPbFQ1TC1ucUFrQWFzYkxSUnV2VTM0MFkyeXlGSVpaVjVDODM4aU1wYVIwQkRNUk1TNkRwejNsVmpTU1p3VmI0NnJEWks0WDlqWXhoWFY2bW5hNHZQRGR6VEtPSkMwMV9xM0lDZWlmVi1yS28yaUU1eUZOX2thU0FtWmFoUW9WRGNaV3UyTUZpdkdLTWY2Wmc?oc=5",
+   "title": "Trump’s State of the Union that Pelosi famously tore up will be at her new institute - The Washington Post",
+   "people": [
+    "trump",
+    "pelosi"
+   ],
+   "pair": [
+    "pelosi",
+    "trump"
+   ],
+   "polarity": "feud",
+   "confidence": 0.9,
+   "summary_en": "Trump's torn SOTU speech will be displayed at Pelosi's institute, symbolizing their feud.",
+   "summary_ko": "펠로시가 찢었던 트럼프 연두교서 연설문이 펠로시 연구소에 전시되며 두 사람의 갈등 상징.",
+   "classified": true
+  },
+  {
+   "id": "sig-fc606ca3",
+   "date": "2026-12-13",
+   "source": "The Hill",
+   "url": "https://thehill.com/homenews/house/6277285-nancy-pelosi-keeps-shredded-speech/",
+   "title": "Pelosi reveals she kept Trump’s torn State of the Union speech",
+   "people": [
+    "trump",
+    "pelosi"
+   ],
+   "pair": [
+    "pelosi",
+    "trump"
+   ],
+   "polarity": "feud",
+   "confidence": 0.9,
+   "summary_en": "Pelosi reveals she preserved the torn SOTU speech, highlighting past hostility toward Trump.",
+   "summary_ko": "펠로시가 찢어진 연두교서 연설문을 보관했음을 공개하며 트럼프와의 과거 적대 관계 부각.",
+   "classified": true
+  },
+  {
+   "id": "sig-e6ab7483",
+   "date": "2026-12-13",
+   "source": "The Hill",
+   "url": "https://thehill.com/homenews/senate/6277347-cassidy-rejects-vance-populism/",
+   "title": "Cassidy disagrees with Vance on ‘prescription’ to fixing affordability",
+   "people": [
+    "vance",
+    "cassidy"
+   ],
+   "pair": [
+    "cassidy",
+    "vance"
+   ],
+   "polarity": "feud",
+   "confidence": 0.9,
+   "summary_en": "Cassidy disagrees with Vance on fixing affordability.",
+   "summary_ko": "캐시디가 물가 안정 해법을 두고 밴스와 이견을 보였다.",
+   "classified": true
+  },
+  {
+   "id": "sig-97b1f45e",
+   "date": "2026-12-13",
+   "source": "The Hill",
+   "url": "https://thehill.com/homenews/campaign/6277543-ernst-names-2028-gop-contenders/",
+   "title": "Ernst praises Rubio, Huckabee Sanders, Vance amid 2028 speculation",
+   "people": [
+    "vance",
+    "rubio",
+    "ernst",
+    "sanders"
+   ],
+   "pair": [
+    "ernst",
+    "vance"
+   ],
+   "polarity": "ally",
+   "confidence": 0.85,
+   "summary_en": "Ernst praises Vance among potential 2028 candidates.",
+   "summary_ko": "언스트가 2028년 대선 주자군에서 밴스를 칭찬했다.",
+   "classified": true
+  },
+  {
+   "id": "sig-5b9c7127",
+   "date": "2026-12-13",
+   "source": "NBC News",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYkpOTFlyZjFhVnc0cUo4XzU1UjVSejJVLV9oeVJFcmUzV1lNUnh4Z1FVejF6YnRDWTFCRjl3Q1A4TE9aNDZaWlEwNDMyRExKSWlpZGFTN2wyTjJfSVJtWXBxUXNsQW5QQTFlQ3lpaDFOcnV1Y3Jxc3BHemVISTZORnRtVk1oRjdMQk9ZVG93RUJEcHd3V0JTMS1aVVFaWDdiVWtzRjl5UTZoRjFxeklWX2Nza2pqOE05MUE?oc=5",
+   "title": "Thom Tillis says Vance can’t ‘recreate that magic’ of Trump - NBC News",
+   "people": [
+    "trump",
+    "vance",
+    "tillis"
+   ],
+   "pair": [
+    "tillis",
+    "vance"
+   ],
+   "polarity": "feud",
+   "confidence": 0.85,
+   "summary_en": "Tillis says Vance cannot recreate Trump's political magic.",
+   "summary_ko": "틸리스가 밴스가 트럼프의 정치적 매직을 재현할 수 없다고 비판했다.",
+   "classified": true
+  },
+  {
+   "id": "sig-31ea850c",
+   "date": "2026-12-13",
+   "source": "Washington Examiner",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUXBOVGQyeDYtRlBiaDN0aFRVTVJvMUZyY2lqNDRDbDBUR0lGUzRnYUo0Yk0wZ2tsTUROM3NUMHdHSy1Jc2VMVkFLWnh4ejR0RFVNdURLUm9TNS1YYklIMFVvVDNtajdUbXRSS0xwVnZ2Mm5fdGx4MkRFNklaZ215d1ltejRtbXhCQmgxWElLQnZWa0VtYjJlcEJrMVNjdHVHY0VzclRJM3J0MW1FZXlCMjFIRllHQm50Z2lzcWpVdw?oc=5",
+   "title": "Tillis says Vance shouldn’t try to recreate Trump’s MAGA movement - Washington Examiner",
+   "people": [
+    "trump",
+    "vance",
+    "tillis"
+   ],
+   "pair": [
+    "tillis",
+    "vance"
+   ],
+   "polarity": "feud",
+   "confidence": 0.85,
+   "summary_en": "Tillis warns Vance against trying to replicate Trump's MAGA movement.",
+   "summary_ko": "틸리스가 밴스에게 트럼프의 MAGA 운동을 모방하려 하지 말라고 경고했다.",
+   "classified": true
+  },
+  {
+   "id": "sig-4681b552",
+   "date": "2026-12-13",
+   "source": "NBC News",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTE02RkN2cmFadWpnOXJSNF9YLTVwUWdtcjNPUF9paVk1cXFlb2FlSDJSbjRtNnNqMHBJR1EwanFabVFFeW1nZ0FOZWNiVW16U2JCRWxCWjlrTzZQRTdEbjVHNVpja2Q0QzJrRGNWR1ctOFp6b3VtNWFCOUdFUmVLWjRZSXFwaEhmMjBpQl9OS3BqdThvTzVSWF9pZkNnV2hBT01KV19DeTNuWlFMU2djLVFFclU5c3h5VTlPc2tsMGZvaGR4ZVo0RERkV3VtSWloaFpr?oc=5",
+   "title": "Thom Tillis says JD Vance can’t ‘recreate that magic’ of ‘what President Trump did’ - NBC News",
+   "people": [
+    "trump",
+    "vance",
+    "tillis"
+   ],
+   "pair": [
+    "tillis",
+    "vance"
+   ],
+   "polarity": "feud",
+   "confidence": 0.85,
+   "summary_en": "Tillis says Vance cannot recreate the magic of what Trump did.",
+   "summary_ko": "틸리스가 밴스가 트럼프가 이룬 매직을 재현할 수 없다고 말했다.",
+   "classified": true
+  },
+  {
+   "id": "sig-89f0eec4",
+   "date": "2026-12-13",
+   "source": "NBC News",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ1N5ZkFNd0FyV3NpY0QwUC1CejdjMHc5cjJjQnFMaXQ5aTIzc3d1Y2lJTFQyM2dsYXNtc2RDa3h0OUdiSThLUkJvT2l0RzFFaVpjWG5hNXJDOTcyc2JyTktlSXdxTUpGeUpiSXFTTy1ucmZCa211R2pVa1d1ZFVQRkwycldPMU41S01VZlBiNE9qMTZlcWJ3aDZQVTE2SDBYUUY0LWJCZjZaMXlJYkh2dS1TeHBWZXh3?oc=5",
+   "title": "Thom Tillis: President Trump ‘made a bad bet early’ with Putin - NBC News",
+   "people": [
+    "trump",
+    "tillis"
+   ],
+   "pair": [
+    "tillis",
+    "trump"
+   ],
+   "polarity": "feud",
+   "confidence": 0.9,
+   "summary_en": "Sen. Tillis criticizes Trump's early approach to Putin as a bad bet.",
+   "summary_ko": "틸리스 상원의원이 트럼프의 푸틴에 대한 초기 접근을 '나쁜 내기'라고 비판했습니다.",
+   "classified": true
+  },
+  {
+   "id": "sig-b2b78c6c",
+   "date": "2026-12-13",
+   "source": "CNN",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVks5ZGlyVXBwRF85S3VtaVRvNkdFakl3M2JncEFTZkFyZ056a2ViYVVSYkdMdGZLb04xTnJsanM0dXo2RXZqZVdiTl9aT3VFR2VzVlN0TUdhWGdrMlMyekVVOXpla2F3cmYwWXUzT1IxWW9OWWY1dmVvbEcwcHlKeGVIZXZIczAzbEROSlN0T2hLSWljXzB1bXlWS0w?oc=5",
+   "title": "GOP Sen. Cassidy rejects Vance’s populism as fix for affordability - CNN",
+   "people": [
+    "vance",
+    "cassidy"
+   ],
+   "pair": [
+    "cassidy",
+    "vance"
+   ],
+   "polarity": "feud",
+   "confidence": 0.9,
+   "summary_en": "Sen. Cassidy rejects Vance's populism as a solution for affordability.",
+   "summary_ko": "캐시디 상원의원이 밴스의 포퓰리즘을 물가 해결책으로 거부했습니다.",
+   "classified": true
+  },
+  {
+   "id": "sig-b945c199",
+   "date": "2026-12-13",
+   "source": "CNN",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Fd1BmVkdlZnZIcS1ZRjg1QVRJT2xCSnk2YWZpTDN4RlBEOFVFOWM0anJITWdIOTF6SW5XYkpRa0JMZmxIWTI0U1dBZHYxaTJmSFgxeW1JWWQ3MEIxRHhyZVlhT2lSYlloZlV5V0xmX1ZiZVlXdDJ4M0sxNlJSdw?oc=5",
+   "title": "Sen. Cassidy pushes back against Vance's healthcare claims: 'I'm a little more experienced than J.D.' - CNN",
+   "people": [
+    "vance",
+    "cassidy"
+   ],
+   "pair": [
+    "cassidy",
+    "vance"
+   ],
+   "polarity": "feud",
+   "confidence": 0.95,
+   "summary_en": "Sen. Cassidy pushes back on Vance's healthcare claims citing more experience.",
+   "summary_ko": "캐시디 상원의원이 밴스의 의료 주장을 반박하며 자신이 더 경험이 많다고 밝혔습니다.",
+   "classified": true
+  },
+  {
+   "id": "sig-f34b2e59",
+   "date": "2026-12-13",
+   "source": "CNN",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ELU42TzVHZDB4RVpiVGZ5R2dMeXc1eGVSRXpoMmdmNDhQc2ZnZjJBRTR6dlk3QnVnSnJ3cUktNU1DRUdJeVRHXzEtb3FiTHRRNUtGWWxmcDIxNXpBcHlrc0ZPcld3WUJ4UnJkX0RSLVNhS0dCc3hwU3Zhak4zb2c?oc=5",
+   "title": "GOP Sen. Tom Cotton breaks from Trump — and Vance — on key issues as he mulls 2028 bid - CNN",
+   "people": [
+    "trump",
+    "vance",
+    "cotton"
+   ],
+   "pair": [
+    "cotton",
+    "vance"
+   ],
+   "polarity": "feud",
+   "confidence": 0.85,
+   "summary_en": "Sen. Cotton breaks from Vance on key issues while mulling a 2028 bid.",
+   "summary_ko": "코튼 상원의원이 2028년 대선 출마를 저울질하며 밴스와 주요 이슈에서 결별했습니다.",
+   "classified": true
+  },
+  {
+   "id": "sig-e12145c",
+   "date": "2026-12-13",
+   "source": "The Wall Street Journal",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZFdiNzcxQXBSU29CNjQ1NzFRYjk4XzVoSFFEdndxOTFZOFpQOVFPd1NRR1pxVUxZNHNjM3JHdlNsYXFJb25aOTdmaEY5VWZqanlyRHlOTkxSWjNhQlhGZzlKRkNvVTJrTHdGcXdzaW5XU2Jyc3ZhMjFxYmFtMjM2MTJ1VmNraTBDdkZkUXRrOTBoMkRSRW9nbWFHYw?oc=5",
+   "title": "Opinion | JD Vance and Ro Khanna Agree: Pay Up or Face the Pitchforks - WSJ",
+   "people": [
+    "vance",
+    "khanna"
+   ],
+   "pair": [
+    "khanna",
+    "vance"
+   ],
+   "polarity": "ally",
+   "confidence": 0.95,
+   "summary_en": "Vance and Khanna agree on the need to address economic inequality.",
+   "summary_ko": "밴스와 칸나가 경제 불평등 해소의 필요성에 동의했습니다.",
+   "classified": true
+  },
+  {
+   "id": "sig-7f2a5dd0",
+   "date": "2026-12-13",
+   "source": "CNN",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS0lYZ1pyVkJtb1hOejNNdzA4ZUNid0NUS1ZTRjBsM1czTnBBVGRYVHNhdko3UW9mbHp1a0ptT2d6Y3ExQU5laGUxVUhSb1dJNmJCbUxhTVFweW9QaGhuUkotUzVpcnlYd25OeE9IY2xGRXlpVlpKN01qcU1xMUpBOG5udE0?oc=5",
+   "title": "Departing Congress after 40 years, Pelosi says she chooses to ‘just ignore’ Trump antics - CNN",
+   "people": [
+    "trump",
+    "pelosi"
+   ],
+   "pair": [
+    "pelosi",
+    "trump"
+   ],
+   "polarity": "feud",
+   "confidence": 0.85,
+   "summary_en": "Pelosi says she chooses to ignore Trump's antics after 40 years in Congress.",
+   "summary_ko": "펠로시가 40년 의정 생활을 마치며 트럼프의 언행을 '무시하겠다'고 밝혔습니다.",
+   "classified": true
+  },
+  {
    "id": "sig-a1f25666",
    "date": "2026-12-12",
    "source": "CNN",
@@ -17,8 +303,8 @@
    ],
    "polarity": "feud",
    "confidence": 0.95,
-   "summary_en": "An appeals court blocks Hegseth's effort to punish Sen. Kelly over a video on illegal orders.",
-   "summary_ko": "항소법원이 헤그세스의 켈리 상원의원 징계 시도를 차단했다.",
+   "summary_en": "Appeals court blocks Hegseth's effort to punish Senator Kelly over his video urging troops to refuse illegal orders.",
+   "summary_ko": "항소법원이 헤그세스의 켈리 상원의원 징계 시도를 차단했습니다. 불법 명령 거부 영상 관련입니다.",
    "classified": true
   },
   {
@@ -37,8 +323,8 @@
    ],
    "polarity": "ally",
    "confidence": 0.9,
-   "summary_en": "Sen. Blackburn praises Rubio's Patriot Awards speech highlighting opportunity.",
-   "summary_ko": "블랙번 상원의원이 루비오의 '기회의 선물' 연설을 칭찬했다.",
+   "summary_en": "Senator Blackburn praises Rubio's Patriot Awards speech highlighting the 'gift of opportunity'.",
+   "summary_ko": "블랙번 상원의원이 루비오의 '기회의 선물' 연설을 칭찬했습니다.",
    "classified": true
   },
   {
@@ -79,26 +365,6 @@
    "confidence": 0.9,
    "summary_en": "Pelosi calls Trump's legacy fixation 'a sign of great insecurity.'",
    "summary_ko": "펠로시가 트럼프의 업적 집착을 '큰 불안감의 신호'라고 비판했다.",
-   "classified": true
-  },
-  {
-   "id": "sig-4197b3fc",
-   "date": "2026-12-11",
-   "source": "NBC News",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeU84VFhjZ0VVamQtYmxqOTVqakRUWE5oU1kxXzVXMldWTkdMRU5zWS1nWlBGVGxqU0xwTkNrb0RCT0tacTJhVVpZOW9uZXpwRnJfbHVqM2J2eVR1UmNULXlOS0dqOXp6R2pkbGplbGQ5RVMybUUxYUREalRlMXcyaXg4b0ZUSGJNaFgzOTRqQ1V2YUxzVkt0eUtRUW9sbHNBNm9nRzIzdWVUMmRicTVSRk5HaWxCRlVnNHc?oc=5",
-   "title": "‘Best vote I ever took’: Sen. Cassidy reflects on vote to convict Trump - NBC News",
-   "people": [
-    "trump",
-    "cassidy"
-   ],
-   "pair": [
-    "cassidy",
-    "trump"
-   ],
-   "polarity": "feud",
-   "confidence": 0.9,
-   "summary_en": "Senator Cassidy reflects on his vote to convict Trump during impeachment, calling it the best vote he ever took.",
-   "summary_ko": "캐시디 상원의원이 트럼프 탄핵 유죄 표결을 자신의 최고의 투표였다고 회고했습니다.",
    "classified": true
   },
   {
@@ -217,8 +483,8 @@
    ],
    "polarity": "feud",
    "confidence": 0.95,
-   "summary_en": "Court rules Hegseth cannot punish Sen. Kelly for urging troops to refuse illegal orders.",
-   "summary_ko": "법원이 헤그세스의 켈리 상원의원 징계를 불허했다.",
+   "summary_en": "Court rules Hegseth cannot punish Senator Kelly for urging service members to refuse illegal orders.",
+   "summary_ko": "법원이 헤그세스의 켈리 상원의원 징계를 불허했습니다. 불법 명령 거부 권유 관련입니다.",
    "classified": true
   },
   {
@@ -237,8 +503,8 @@
    ],
    "polarity": "feud",
    "confidence": 0.9,
-   "summary_en": "Appeals court rules Defense Secretary Hegseth cannot punish Senator Mark Kelly over his video on unlawful orders.",
-   "summary_ko": "항소법원이 헤그세스 국방장관이 불법 명령 관련 영상을 올린 마크 켈리 상원의원을 처벌할 수 없다고 판결했습니다.",
+   "summary_en": "Appeals court upholds ruling that Hegseth cannot punish Sen. Mark Kelly for his video on unlawful orders.",
+   "summary_ko": "항소법원이 헤그세스가 '불법 명령' 영상으로 켈리 상원의원을 처벌할 수 없다는 판결을 유지하다.",
    "classified": true
   },
   {
@@ -344,6 +610,187 @@
    "classified": true
   },
   {
+   "id": "sig-1a94f6f4",
+   "date": "2026-12-11",
+   "source": "ABC News",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON1lTTWZvaGJOSml0MVludlNkZnN5UFd1Yk5yZXQ3ZlB2ZVo2amh2cHB4VTB4Z3JOMHpLd1ROZTUtUF9tNmxVRjl5Z0owT05kNm92VE1oajJITllsTzJYQlZpYTdKZVlucTJCTGdBZzdJQWtZMkd1a2hadkJrbjZfQk8xaTJNLUdiT19fNWtFZlRmcG9CdWRKNmFnTWNxeUZ0TGQ40gGoAUFVX3lxTE1lRmtaZDdVdE9Cd0cwNkhOQklBM0QxX2hNMnVfVGw0aktwOW96XzJHQWhxelF1M3lFeGhPNkVzOEh1WGs5N1F4S2FtSmx0a2E3VWR1cTQ3cDQydlFLUlNBVk5Nby1QbDR6eGdoUlRFY3FzdDFlaWw4Z3VnMkRIUzh2Ri02bE5DUjBxckV2QXdzd1U0LU8wclFUdi03d0M1aTVoTTREZTlhSA?oc=5",
+   "title": "Sen. Warren demands answers from RFK Jr. over 'calamitous' response to cyclosporiasis outbreak - ABC News - Breaking News, Latest News and Videos",
+   "people": [
+    "rfk-jr",
+    "warren"
+   ],
+   "pair": [
+    "rfk-jr",
+    "warren"
+   ],
+   "polarity": "feud",
+   "confidence": 0.95,
+   "summary_en": "Senator Warren demands answers from RFK Jr. over 'calamitous' cyclosporiasis outbreak response.",
+   "summary_ko": "워런 상원의원이 RFK 주니어의 '참담한' 사이클로스포라증 대응에 답변을 요구하다.",
+   "classified": true
+  },
+  {
+   "id": "sig-74e24cb2",
+   "date": "2026-12-11",
+   "source": "ABC News",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdmtHM0RxaGtLV2x3NG1JRE90V3R5RjhGWUNuOUhoV0k3WVhwT0l5eGJGRzk5enh4SHN0NGxIV183Vm9yczNud2F0eElLanVlRXYyd1hkM2dCZ3hqV1lzRUFydGZ2ZVcySU9hLXAydzZ0VWpsV1RFZ3RMZFNWMUd2RlduMzY0OWwwb3BZ0gGQAUFVX3lxTE1rcTVhMGRWTlNtUHkyT19DNFk3TzBhVWVtQXZ6Tk5JRTN2TDhGOU9FX2tMTUc2cWhqZlhXSkRLZktGd053TDJtR1hLZDVMaEtTMnZlY2JJTTljUkVzSjNHUmk0RlZVT3R6UGxEM2t0eHhyUnVSSl8wOHkwd0VIYWFENmZ5b1B2a3lRWWl0QXdNeA?oc=5",
+   "title": "Jan. 6 should follow Trump 'to his grave,' Biden says in new memoir - ABC News - Breaking News, Latest News and Videos",
+   "people": [
+    "trump",
+    "biden"
+   ],
+   "pair": [
+    "biden",
+    "trump"
+   ],
+   "polarity": "feud",
+   "confidence": 0.95,
+   "summary_en": "Biden says the January 6 attack should follow Trump 'to his grave' in new memoir.",
+   "summary_ko": "바이든이 회고록에서 1월 6일 사태가 트럼프를 '무덤까지' 따라가야 한다고 말하다.",
+   "classified": true
+  },
+  {
+   "id": "sig-c7ef1b98",
+   "date": "2026-12-11",
+   "source": "ABC News",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQejRNeDdaRXJuRV80M0kzSVR3b1hmcG1JZE9fTG1takY0dklqMC12MzlDT2x5S0lhQndBUTB6X0xzSDlDc0M4dWhSSzRaTGMyZkpmMUpJWVlqblNlRm9fT2RlVHlYcExrR2pqblg5YUlIb1pMcVhMbGtCVzJ0MlhPbW1xdmozNjVTRDBySmxCcm5MSFZxdHc4QklmcTFERVEwZ0NKWUxjUE5wWGEtWWxMbdIBtgFBVV95cUxQQ0pmMk1YV3NMSG5IOEg1VVV5TDdrYWdvN0pBaExDMW5HYXhoanJQNVBEcmt0NlMyaHZndUo3N2dFWDB1RnQ0VkhtQnp5Vk1DWl9ybXBTUnJzdkFPWFpYdWtzUmhaTV82Z1U4bkV1d1RYaGg2N0UyMGFMeUdJM21JVWpMb3lMbUc4bXRzT3ZBU0hWQkNHdnI0dHhMM2FfMHQxREJYRUdGN1o3S284WUZXRDBXUjh0Zw?oc=5",
+   "title": "Trump fires DHS secretary Kristi Noem, replaces her with Sen. Markwayne Mullin - ABC News - Breaking News, Latest News and Videos",
+   "people": [
+    "trump",
+    "noem"
+   ],
+   "pair": [
+    "noem",
+    "trump"
+   ],
+   "polarity": "feud",
+   "confidence": 0.95,
+   "summary_en": "Trump fires DHS Secretary Kristi Noem and replaces her with Sen. Markwayne Mullin.",
+   "summary_ko": "트럼프가 크리스티 노엄 국토안보부 장관을 해임하고 마크웨인 멀린 상원의원으로 교체하다.",
+   "classified": true
+  },
+  {
+   "id": "sig-ae5e073b",
+   "date": "2026-12-11",
+   "source": "ABC News",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSkE0Q0dzei1mbEZwUE53RG5EZEpGQjc5MC05eVloTHNwd0t2Mi1rUkVaXzY0SE9yUmlNN0hSa3VFdm1FZTJCc0NiT3ZhdmpKNDJxWVhZRG84c2xvRHFUTE9HN1Mya3FjdkdZcC01RmwtM3ppN0FsaEV2SEZ2OGI3N2Fla2Njb0dhNDRPMWx5eF9qYU9zOUZ0dnhQcl9VU28zSW5ub2NjajMyekh1aWdv0gG0AUFVX3lxTE5DaXJTbjE0WGlwcEI1QnplQ3IzdnVUblhHcVNpb0ZlVWk4YVBTZUdLUVRGN0JfN2xTSFFOUlZfR3Z1VFd5dUpSX3plM0RzNHNFWW55WEpZbGZYVHhpSUxFMkpsWmoxWmtzNWxPRUc5MElNVGVzMGlPb3oxUjFpSVc5dDFLa2Q2bWM0TlF0YnVCby16dFBHRTRDcmFIWjludjJhR19IVmxGQU5HRWItOGVBTXdDXw?oc=5",
+   "title": "Bill Clinton blasts Republicans for deposing Hillary, says 'I did nothing wrong' - ABC News - Breaking News, Latest News and Videos",
+   "people": [
+    "hillary",
+    "bill-clinton"
+   ],
+   "pair": [
+    "bill-clinton",
+    "hillary"
+   ],
+   "polarity": "ally",
+   "confidence": 0.95,
+   "summary_en": "Bill Clinton defends Hillary Clinton by blasting Republicans for deposing her.",
+   "summary_ko": "빌 클린턴이 공화당을 비난하며 힐러리 클린턴을 옹호하다.",
+   "classified": true
+  },
+  {
+   "id": "sig-71ceff5f",
+   "date": "2026-12-11",
+   "source": "ABC News",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMlF6RlZzSWU5aXFxWkNoR1IyUnRIY2NVeXFsejhreTV4ajQwUlh6SDhVdmZHblFtQzY5VFlPbVZTYjU3UWRFRFItOWROdEtvdjU1U0J5b19Hb042ZVZZOFRIVE11T0p5TTJYT1dWRi1TTC0teXVyQTI3ZEttOXR0alFIWnhiQnRxWjVJQjJNSjJxX2xlZVVQQllNZGo4UdIBowFBVV95cUxNaGdYajUtQXotMFpXWGI2NXpPQlJIU2g2TGxkd1YycUpPVGhBYUJmY1lBUDROZi1PLUJic0dKWkVRRzlyTHZNZmpfNG1mTTg1Vk9lbmhBRTF4RFQ5ZVBja0l1c1FhekstWGlTT0ZFZDU5bUJfd3hhSE92eVlmUm5zT0R6eEluX1lUYmkxWXNHQi1LMlctQUQzSUFZRElkbGs0VFZR?oc=5",
+   "title": "Trump replacing Pam Bondi as attorney general, Todd Blanche to step in - ABC News - Breaking News, Latest News and Videos",
+   "people": [
+    "trump",
+    "bondi"
+   ],
+   "pair": [
+    "bondi",
+    "trump"
+   ],
+   "polarity": "feud",
+   "confidence": 0.9,
+   "summary_en": "Trump replaces Pam Bondi as attorney general with Todd Blanche.",
+   "summary_ko": "트럼프가 팸 본디 법무장관을 토드 블랑슈로 교체하다.",
+   "classified": true
+  },
+  {
+   "id": "sig-74cec2c5",
+   "date": "2026-12-11",
+   "source": "ABC News",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWW9TNGl2ei1tS1JmazJ5eEFhV0RhQjlNb2RaNnZXYl9zMGQzbndoZWdwOXRHNGFnM2t2LUJueC1keXhTYy1xazVQLVI2SllWUDVNYTdtdUVOWVBJalVPaDBLNW9EcHlveVlvbDZ2ZE5oa19yQ3B2N1pHWjFuUTFvWmlFRndqRW0yZ3Q0dWVNemlfSVEtN3JYcU9fdktoWV9FZDFSNmowT29HZmNlTlHSAbMBQVVfeXFMTWdtN1R6ZW1qemxnck1famJyT0F4eXQtRW1xVUtTakt6ckNzRVhabkRxWHlrU0ZoS05oVEQyT3BEck1Ic1ZqNTd3bmUyemVkY3ktZHlka1lBYkNBdEY0OFBCYTlxZjV6dXJteHc0YXhQejhNYzhLTGtlZU5ZcnZUM2dmRnRsNFNKbVczbHBCcl81NUJUY1hLNkpHNTV6R0RkdHM5dWZ2ZjBtWGN2cTFTLXV0Ujg?oc=5",
+   "title": "Trump-endorsed Rep. Mike Collins wins Georgia GOP runoff to take on Democratic Sen. Jon Ossoff: AP projects - ABC News - Breaking News, Latest News and Videos",
+   "people": [
+    "collins-susan",
+    "ossoff"
+   ],
+   "pair": [
+    "collins-susan",
+    "ossoff"
+   ],
+   "polarity": "feud",
+   "confidence": 0.8,
+   "summary_en": "Trump-backed Mike Collins wins GOP primary to challenge Senator Ossoff in Georgia Senate race.",
+   "summary_ko": "트럼프 지지 마이크 콜린스가 오소프 상원의원 도전을 위한 공화당 경선에서 승리했습니다.",
+   "classified": true
+  },
+  {
+   "id": "sig-7ec9bea3",
+   "date": "2026-12-11",
+   "source": "ABC News",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNnBlMktCX0l6dTFDZjI3eDd0aXgyVjJVcUNubVNCb1VpQXNSWDdQV1p5SDI0WHBabDdfUmJJSWlPZUZVV1htYk5tTzB4YkFqOWJNM09zVWdVeEdzYVlyeU56OFVDT1Q1d3dxanUwVVkzbjZHQ2dtdmZ6YnhJU3lCT0pWdnhyNGFDZU1Jemd0aFl0Vlh6WjB0clRZSFBzblA2TDlhbjY0SdIBrAFBVV95cUxPZ3B0WU1fQzRCZlowU1dNVTFRRlFnVmMzT09yakxhN2RWamFrUmwtcjdsTXR1OHFvcTZ0N0ROdENJeGhkUEh0RFVZQlprczJwSU5kTWZsOXBzWnpxWVJCX2NtUlFJR2JyNGh3NVhhemthYndrQm9kb0JxWEwxaG5NSW9mQmtqVXhoNmRYaTM5X2xpbWJ5a0FuZUY5TVc2Ylp6NkNOQWZUdnNVWXpK?oc=5",
+   "title": "Maine Republican Sen. Susan Collins and Democrat Troy Jackson spar over Trump, trade and abortion in Senate Debate - ABC News - Breaking News, Latest News and Videos",
+   "people": [
+    "trump",
+    "collins-susan"
+   ],
+   "pair": [
+    "collins-susan",
+    "trump"
+   ],
+   "polarity": "feud",
+   "confidence": 0.85,
+   "summary_en": "Senator Collins and Troy Jackson clash over Trump, trade, and abortion in Maine Senate debate.",
+   "summary_ko": "콜린스 상원의원과 트로이 잭슨이 트럼프, 무역, 낙태 문제를 놓고 메인주 상원 토론에서 격돌했습니다.",
+   "classified": true
+  },
+  {
+   "id": "sig-47183fe1",
+   "date": "2026-12-11",
+   "source": "CNN",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaVlLNTF0eEg5a3NDZko0LTY1YUNMVWVodl83WWYxaENNbVNvcnpRTlZZZTQ5ZkRLY29JZi1Wbk91NE5Zd1JpOF8ydElOaC16bEhvT2pHME1uRl8yWkJfaVp1anNkenBud1lIYVV1aUN1dlhIbU5oaFE2REdZcUs0Mm83cUZOU2E1?oc=5",
+   "title": "Duckworth blasts Trump and Hegseth after talks collapse on Iran war restrictions | CNN Politics - CNN",
+   "people": [
+    "trump",
+    "hegseth",
+    "duckworth"
+   ],
+   "pair": [
+    "duckworth",
+    "hegseth"
+   ],
+   "polarity": "feud",
+   "confidence": 0.9,
+   "summary_en": "Senator Duckworth attacks both Trump and Hegseth following collapsed Iran war restriction talks.",
+   "summary_ko": "더크워스 상원의원이 이란 전쟁 제한 협상 결렬 후 트럼프와 헤그세스를 맹비난했습니다.",
+   "classified": true
+  },
+  {
+   "id": "sig-4197b3fc",
+   "date": "2026-12-10",
+   "source": "NBC News",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeU84VFhjZ0VVamQtYmxqOTVqakRUWE5oU1kxXzVXMldWTkdMRU5zWS1nWlBGVGxqU0xwTkNrb0RCT0tacTJhVVpZOW9uZXpwRnJfbHVqM2J2eVR1UmNULXlOS0dqOXp6R2pkbGplbGQ5RVMybUUxYUREalRlMXcyaXg4b0ZUSGJNaFgzOTRqQ1V2YUxzVkt0eUtRUW9sbHNBNm9nRzIzdWVUMmRicTVSRk5HaWxCRlVnNHc?oc=5",
+   "title": "‘Best vote I ever took’: Sen. Cassidy reflects on vote to convict Trump - NBC News",
+   "people": [
+    "trump",
+    "cassidy"
+   ],
+   "pair": [
+    "cassidy",
+    "trump"
+   ],
+   "polarity": "feud",
+   "confidence": 0.95,
+   "summary_en": "Sen. Cassidy reflects on his vote to convict Trump, calling it the best vote he ever took.",
+   "summary_ko": "캐시디 상원의원이 트럼프 유죄 표결을 회고하며 '내가 던진 최고의 표'라고 밝혔습니다.",
+   "classified": true
+  },
+  {
    "id": "sig-154c15b9",
    "date": "2026-12-10",
    "source": "NBC News",
@@ -359,8 +806,8 @@
    ],
    "polarity": "feud",
    "confidence": 0.95,
-   "summary_en": "Sen. Cassidy reaffirms his vote to convict Trump as the best vote of his career.",
-   "summary_ko": "캐시디 상원의원, 트럼프 탄핵 유죄 표결을 '인생 최고의 표결'이라 재확인.",
+   "summary_en": "Sen. Cassidy describes his vote to convict Trump as the 'best' of his life.",
+   "summary_ko": "캐시디 상원의원이 트럼프 유죄 표결을 '인생 최고의 표결'이라고 평가했습니다.",
    "classified": true
   },
   {
@@ -379,8 +826,8 @@
    ],
    "polarity": "feud",
    "confidence": 0.95,
-   "summary_en": "Sen. Cassidy states he has no regrets about voting to remove Trump from office.",
-   "summary_ko": "캐시디 상원의원, 트럼프 축출 표결에 후회 없다고 밝혀.",
+   "summary_en": "Sen. Cassidy expresses no regrets about voting to remove Trump from office.",
+   "summary_ko": "캐시디 상원의원이 트럼프 축출 표결에 후회가 없다고 밝혔습니다.",
    "classified": true
   },
   {
@@ -399,8 +846,8 @@
    ],
    "polarity": "feud",
    "confidence": 0.95,
-   "summary_en": "Sen. Cassidy calls his vote to convict Trump the best vote of his life.",
-   "summary_ko": "캐시디 상원의원, 트럼프 유죄 표결을 '인생 최고의 표결'이라 칭해.",
+   "summary_en": "Sen. Cassidy states his vote to convict Trump was the best vote of his life.",
+   "summary_ko": "캐시디 상원의원이 트럼프 유죄 표결을 '내 인생 최고의 표결'이라고 말했습니다.",
    "classified": true
   },
   {
@@ -419,8 +866,8 @@
    ],
    "polarity": "feud",
    "confidence": 0.95,
-   "summary_en": "In a parting shot, Sen. Cassidy calls his vote to convict Trump the best of his life.",
-   "summary_ko": "캐시디 상원의원, 퇴임 앞두고 트럼프 유죄 표결을 '인생 최고'라 평가.",
+   "summary_en": "In a parting shot, Sen. Cassidy calls his vote to convict Trump the 'best' of his life.",
+   "summary_ko": "퇴임을 앞둔 캐시디 상원의원이 트럼프 유죄 표결을 '최고의 표결'이라며 작심 발언을 했습니다.",
    "classified": true
   },
   {
@@ -438,9 +885,9 @@
     "trump"
    ],
    "polarity": "ally",
-   "confidence": 0.8,
-   "summary_en": "Trump floats Lawler for UN ambassador, indicating a potential appointment.",
-   "summary_ko": "트럼프가 로울러를 유엔 대사 후보로 거론하며 기용 가능성을 열었다.",
+   "confidence": 0.9,
+   "summary_en": "Trump floats Mike Lawler for UN ambassador position.",
+   "summary_ko": "트럼프가 마이크 롤러를 유엔 대사직에 거론했다.",
    "classified": true
   },
   {
@@ -458,9 +905,9 @@
     "massie"
    ],
    "polarity": "ally",
-   "confidence": 0.9,
-   "summary_en": "Khanna and Massie mutually encourage each other's potential 2028 presidential bids.",
-   "summary_ko": "카나와 매시가 서로의 2028년 대선 출마를 독려하며 힘을 실어줬다.",
+   "confidence": 0.95,
+   "summary_en": "Massie and Khanna hype each other up over potential 2028 presidential runs.",
+   "summary_ko": "매시와 카나가 2028년 대선 잠재적 출마를 두고 서로를 치켜세우고 있다.",
    "classified": true
   },
   {
@@ -479,8 +926,8 @@
    ],
    "polarity": "ally",
    "confidence": 0.95,
-   "summary_en": "Republican Massie and Democrat Khanna mutually encourage each other to run for president.",
-   "summary_ko": "공화당 매시와 민주당 칸나가 서로 대선 출마를 독려했습니다.",
+   "summary_en": "Republican Massie and Democrat Khanna encourage each other to run for president.",
+   "summary_ko": "공화당 매시와 민주당 카나가 서로 대선 출마를 독려하고 있다.",
    "classified": true
   },
   {
@@ -521,26 +968,6 @@
    "confidence": 0.95,
    "summary_en": "Trump pledges to stand by Hegseth even if he faces impeachment.",
    "summary_ko": "트럼프가 헤그세스가 탄핵당하더라도 그를 지지하겠다고 밝혔다.",
-   "classified": true
-  },
-  {
-   "id": "sig-1a94f6f4",
-   "date": "2026-12-10",
-   "source": "ABC News",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON1lTTWZvaGJOSml0MVludlNkZnN5UFd1Yk5yZXQ3ZlB2ZVo2amh2cHB4VTB4Z3JOMHpLd1ROZTUtUF9tNmxVRjl5Z0owT05kNm92VE1oajJITllsTzJYQlZpYTdKZVlucTJCTGdBZzdJQWtZMkd1a2hadkJrbjZfQk8xaTJNLUdiT19fNWtFZlRmcG9CdWRKNmFnTWNxeUZ0TGQ40gGoAUFVX3lxTE1lRmtaZDdVdE9Cd0cwNkhOQklBM0QxX2hNMnVfVGw0aktwOW96XzJHQWhxelF1M3lFeGhPNkVzOEh1WGs5N1F4S2FtSmx0a2E3VWR1cTQ3cDQydlFLUlNBVk5Nby1QbDR6eGdoUlRFY3FzdDFlaWw4Z3VnMkRIUzh2Ri02bE5DUjBxckV2QXdzd1U0LU8wclFUdi03d0M1aTVoTTREZTlhSA?oc=5",
-   "title": "Sen. Warren demands answers from RFK Jr. over 'calamitous' response to cyclosporiasis outbreak - ABC News - Breaking News, Latest News and Videos",
-   "people": [
-    "rfk-jr",
-    "warren"
-   ],
-   "pair": [
-    "rfk-jr",
-    "warren"
-   ],
-   "polarity": "feud",
-   "confidence": 0.95,
-   "summary_en": "Sen. Elizabeth Warren demands answers from RFK Jr. over the cyclosporiasis outbreak response.",
-   "summary_ko": "엘리자베스 워런 상원의원이 RFK 주니어의 사이클로스포라증 발병 대응을 '재앙적'이라 비판하며 해명을 요구했다.",
    "classified": true
   },
   {
@@ -615,13 +1042,13 @@
     "schumer"
    ],
    "pair": [
-    "schumer",
+    "lawler-mike",
     "trump"
    ],
-   "polarity": "feud",
-   "confidence": 0.85,
-   "summary_en": "Trump suggests Mike Lawler as a Republican candidate to challenge Schumer for his Senate seat, targeting the Democratic leader.",
-   "summary_ko": "트럼프 대통령이 마이크 롤러를 슈머 상원 원내대표의 지역구에 도전할 공화당 후보로 거론하며 민주당 지도부를 겨냥했습니다.",
+   "polarity": "ally",
+   "confidence": 0.9,
+   "summary_en": "Trump suggests Rep. Mike Lawler as a Republican candidate for Schumer's Senate seat or UN ambassador.",
+   "summary_ko": "트럼프가 마이크 롤러 의원을 슈머 상원의원 후임이나 유엔 대사 공화당 후보로 거론했습니다.",
    "classified": true
   },
   {
@@ -780,8 +1207,8 @@
    ],
    "polarity": "feud",
    "confidence": 0.85,
-   "summary_en": "Rand Paul says JD Vance's early lead for 2028 is melting away.",
-   "summary_ko": "랜드 폴 상원의원, 밴스 부통령의 2028 대선 초기 우세가 사라지고 있다고 평가.",
+   "summary_en": "Sen. Rand Paul says JD Vance's early lead for 2028 is 'melting away' while undecided on his own bid.",
+   "summary_ko": "랜드 폴 상원의원이 2028년 대선 출마를 저울질하며 밴스의 초기 우세가 '사라지고 있다'고 평가했습니다.",
    "classified": true
   },
   {
@@ -819,29 +1246,9 @@
     "whitmer"
    ],
    "polarity": "ally",
-   "confidence": 0.85,
-   "summary_en": "Whitmer rules out a presidential run and describes her cooperation with Trump.",
-   "summary_ko": "휘트머가 대선 불출마를 선언하고 트럼프와의 협력 관계를 설명했다.",
-   "classified": true
-  },
-  {
-   "id": "sig-5e2dc353",
-   "date": "2026-12-10",
-   "source": "CNN",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNXhIT01odzFWMGtDVE80UFFYSjVSaEZXTlhHNXU3YzNhWUdhcWpDcHhRMWI2RHlkWXdIcy1wYmxBc19KSVFJaFpJOVlFV1lHWHdHX1FURzd0SEdNb3otTHFyb3VEMGRQdEJxeXZ2UGtfVWpZMllGbzdTdGdFYWFidzc5RUZiQ292Q1kwMjNTR1dNRlQ0Smh3bTZoTWR0TlVEM1NpblBpZVVnWFRKOGxUOHVnbjBmUzJXTkE?oc=5",
-   "title": "Rep. Maxwell Frost says Trump just wants the Epstein files ‘to go away’ - CNN",
-   "people": [
-    "trump",
-    "frost-maxwell"
-   ],
-   "pair": [
-    "frost-maxwell",
-    "trump"
-   ],
-   "polarity": "feud",
    "confidence": 0.9,
-   "summary_en": "Rep. Frost accuses Trump of wanting the Epstein files to disappear.",
-   "summary_ko": "프로스트 의원이 트럼프가 엡스타인 파일이 사라지길 원한다고 비난했다.",
+   "summary_en": "Whitmer shuts door on presidential bid and explains how she started working with Trump.",
+   "summary_ko": "휘트머가 대선 불출마를 선언하고 트럼프와의 협력 시작 배경을 설명했다.",
    "classified": true
   },
   {
@@ -859,9 +1266,9 @@
     "trump"
    ],
    "polarity": "ally",
-   "confidence": 0.8,
-   "summary_en": "Trump considers nominating Rep. Lawler as UN ambassador, signaling support.",
-   "summary_ko": "트럼프가 로울러 의원을 유엔 대사로 지명하는 방안을 검토하며 지지 의사를 내비쳤다.",
+   "confidence": 0.85,
+   "summary_en": "Trump floats Mike Lawler as potential UN ambassador replacement for Mike Waltz.",
+   "summary_ko": "트럼프가 마이크 왈츠 후임으로 마이크 롤러를 유엔 대사로 거론했다.",
    "classified": true
   },
   {
@@ -879,29 +1286,9 @@
     "harris"
    ],
    "polarity": "ally",
-   "confidence": 0.98,
-   "summary_en": "Kamala Harris endorses AOC for Senate and will fundraise for her campaign.",
-   "summary_ko": "카말라 해리스가 AOC의 상원 출마를 공식 지지하고 모금 활동을 돕기로 했습니다.",
-   "classified": true
-  },
-  {
-   "id": "sig-d08e006a",
-   "date": "2026-12-10",
-   "source": "CNN",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMWtfOU9WcVBHcHFKSDVKdTRTQnBoWDd4V0lYM2MyUFRYdzJtSm9zck5DM0hFSFZxRTZybTBuMklIOTlMOWNDSnhpTEtEdnp4V3g5TTBpSFFKSUVxV3pUZVBGbWFSc1hobFYyUlVDTmFnY3lKRnIzZmRReUx5eWVIZU5zcUVQWjJuQzhkZUQ3cXk1bVFZalJYeDFBVEoyUGxtVjBRXzdOWnl2Z3BxdEJJQjVYWHJIT0dQZmFjQg?oc=5",
-   "title": "Sen. Murkowski tears into Trump’s use of TikTok settlement funds for DC projects - CNN",
-   "people": [
-    "trump",
-    "murkowski"
-   ],
-   "pair": [
-    "murkowski",
-    "trump"
-   ],
-   "polarity": "feud",
-   "confidence": 0.9,
-   "summary_en": "Sen. Murkowski criticizes Trump's use of TikTok settlement funds for DC projects.",
-   "summary_ko": "머코스키 상원의원, 트럼프의 틱톡 합의금 DC 사업 전용을 강도 높게 비판.",
+   "confidence": 0.95,
+   "summary_en": "Kamala Harris endorses AOC for Senate and will fundraise for her.",
+   "summary_ko": "카말라 해리스가 AOC의 상원 출마를 지지하고 모금 활동을 돕기로 했다.",
    "classified": true
   },
   {
@@ -920,29 +1307,108 @@
    ],
    "polarity": "feud",
    "confidence": 0.95,
-   "summary_en": "Sen. Cassidy reaffirms his vote to convict Trump as the best vote of his career.",
-   "summary_ko": "캐시디 상원의원, 트럼프 탄핵 유죄 표결을 '인생 최고의 표결'이라 재확인.",
+   "summary_en": "Sen. Cassidy reaffirms his vote to convict Trump in the Jan. 6 impeachment trial, calling it his best vote.",
+   "summary_ko": "캐시디 상원의원이 1월 6일 트럼프 탄핵심판 유죄 표결을 '인생 최고의 표결'이라며 재확인했습니다.",
    "classified": true
   },
   {
-   "id": "sig-8fb13b0e",
+   "id": "sig-3bf559ea",
    "date": "2026-12-10",
-   "source": "Roll Call",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTTM0TTBXNXh4UUs1OTB1N3NXRnF2WTlObEs0WktxNFBJR01ReFBmVnlxbXNwdlpoNzQyRW1FRS1VVHR5d1Bvck9XdllDTFJCM3pPSmZwQW5kYURwcDRGUk5HWEJnNnluLXVweV92M1hkYmx6bDVFS2hXSTJPTTBKUEtFM0V5OWNSTE1Dbk9UM1RLV3RZZU5kc3k2QW5RY1Jnem9VUHVB?oc=5",
-   "title": "Trump floats Lawler as GOP candidate for Schumer’s seat or UN ambassador - Roll Call",
+   "source": "The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNclZVQ0JVR08yMGJrTVZ5MThoV2cwR21HdkljdkUyNEZidFRZenhlQjlxc09kSlRXT3ZCUURwVHdsdno0Sk1BOGo1dEwxazR3U0xKeGx5THBQU1ZsQmVWS2dULUZOaGZodmhCeldxUFZJRGxwbVRyUWdKdW83OS1MYTNYWXNlZTNEbk1DNTJTMmtjZTRFVVFZSDEyQS16TGkxVVhLcDA3QllKQjU2TEF0UVV5OXljeE9adXZBeTBiNVgycmhDWVQtVUF5QVU?oc=5",
+   "title": "Mike Pence says Jensen Huang should have ‘stayed gone,’ lambastes Trump over Nvidia - The Washington Post",
    "people": [
     "trump",
-    "lawler-mike",
-    "schumer"
+    "pence"
    ],
    "pair": [
-    "lawler-mike",
+    "pence",
     "trump"
    ],
+   "polarity": "feud",
+   "confidence": 0.9,
+   "summary_en": "Mike Pence lambastes Trump over Nvidia, saying Jensen Huang should have 'stayed gone.'",
+   "summary_ko": "마이크 펜스가 엔비디아 문제로 트럼프를 맹비난하며 젠슨 황이 '영영 떠났어야 했다'고 말했다.",
+   "classified": true
+  },
+  {
+   "id": "sig-2e9d9506",
+   "date": "2026-12-10",
+   "source": "CNN",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMWtfOU9WcVBHcHFKSDVKdTRTQnBoWDd4V0lYM2MyUFRYdzJtSm9zck5DM0hFSFZxRTZybTBuMklIOTlMOWNDSnhpTEtEdnp4V3g5TTBpSFFKSUVxV3pUZVBGbWFSc1hobFYyUlVDTmFnY3lKRnIzZmRReUx5eWVIZU5zcUVQWjJuQzhkZUQ3cXk1bVFZalJYeDFBVEoyUGxtVjBRXzdOWnl2Z3BxdEJJQjVYWHJIT0dQZmFjQg?oc=5",
+   "title": "Sen. Murkowski tears into Trump’s use of TikTok settlement funds for DC projects | CNN Politics - CNN",
+   "people": [
+    "trump",
+    "murkowski"
+   ],
+   "pair": [
+    "murkowski",
+    "trump"
+   ],
+   "polarity": "feud",
+   "confidence": 0.9,
+   "summary_en": "Sen. Murkowski criticizes Trump's use of TikTok settlement funds for DC projects.",
+   "summary_ko": "머코스키 상원의원이 트럼프의 틱톡 합의금 DC 프로젝트 전용을 강하게 비판했습니다.",
+   "classified": true
+  },
+  {
+   "id": "sig-3a6d599d",
+   "date": "2026-12-10",
+   "source": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUzFwRDg4TzJsT3plbHA1NndXU1NXZF9mcWZuQjF0WkFUSTBZWURHb1JOSXhlNGhYWFVCc1RFU3pHQnExWkhaWmNVLWxScGVtd3h3ejE5QWdQY0c3ekNwVGRYOFNxTU9RMG96a3U4VEgwbkFyZWxXWEw2eEhhTHlhQzRmbkN2RHdfWnM5SHZSWG5HSm5rV1hoWjkzMmsydw?oc=5",
+   "title": "Whitmer's advice for lawmakers working with Trump: Get \"a seat at the table\" - CBS News",
+   "people": [
+    "trump",
+    "whitmer"
+   ],
+   "pair": [
+    "trump",
+    "whitmer"
+   ],
    "polarity": "ally",
-   "confidence": 0.8,
-   "summary_en": "Trump floats Lawler as a GOP candidate for Schumer's seat or UN ambassador.",
-   "summary_ko": "트럼프가 로울러를 슈머 의원 지역구 공화당 후보나 유엔 대사 후보로 거론했다.",
+   "confidence": 0.85,
+   "summary_en": "Whitmer advises lawmakers to get a seat at the table when working with Trump.",
+   "summary_ko": "휘트머가 트럼프와 협력할 때 '협상 테이블에 앉으라'고 의원들에게 조언했다.",
+   "classified": true
+  },
+  {
+   "id": "sig-2b8a89e9",
+   "date": "2026-12-10",
+   "source": "CNN",
+   "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPUGVTZzNLUjBOc0gyc2I0Z2F3YXc2NUQ5S0Y4RTV2OXRKOG9LX2pnMThfVDdwcXBxWjNJaHRyNVVhaGFQTHNjb0h0c2QwVW56anVDWHJuUkFRb2JkQU84Z1pfUDh4eGFjQm1iWjRGTUhyTWlZVm5TOUxfbUJsTnNkVnFsMThHQlI3ZkNGbjlPS29ObjBZVWtqTlFkWjBRdU1kSjIxWVZkZWh1a25sdGVWMDZncmlmWHRJcUFSMlk3S1NVUngwSG80US1TMnV1cll2WjlILW40Q2theDhvcHF2OTY2Q2JvWmo4eU56anZfd3AwSlk1V0U4aHF1R3NES0dmZkpjbXpkeE5hTjdNWnNEcWh6QjM0OWlyR3lLQWh5dTliR0NlUkhpSndSVzJpaFE?oc=5",
+   "title": "Rep. Maxwell Frost says Trump just wants the Epstein files 'to go away' - CNN",
+   "people": [
+    "trump",
+    "frost-maxwell"
+   ],
+   "pair": [
+    "frost-maxwell",
+    "trump"
+   ],
+   "polarity": "feud",
+   "confidence": 0.9,
+   "summary_en": "Rep. Frost accuses Trump of wanting the Epstein files to disappear.",
+   "summary_ko": "프로스트 의원이 트럼프가 엡스타인 파일이 사라지길 원한다고 비난했다.",
+   "classified": true
+  },
+  {
+   "id": "sig-db3c7fff",
+   "date": "2026-12-10",
+   "source": "CNN",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX1lZWEduWFpaSXgySzBEWWJvTldfWU1hSl82Tlc5czM5bUxyQVVOOFYwTVNHa3Z1Qms0TlVDZkFBTXRwelRsUktBYy1id2dGTGZ5QTV3Zno5TTRuM2dQeTZKWGFOQ0VhVnpJSW53QUhQbFF3c1YzVndnM013Y0FYeklLNWFNUnNKaEdyczFYQW56Ymw5aktLd04yZnJBS2xGaU0yVTRXS3gxU3BTM2xJMg?oc=5",
+   "title": "Republican Massie and Democrat Khanna encourage each other to run for president | CNN Politics - CNN",
+   "people": [
+    "massie",
+    "khanna"
+   ],
+   "pair": [
+    "khanna",
+    "massie"
+   ],
+   "polarity": "ally",
+   "confidence": 0.95,
+   "summary_en": "Republican Massie and Democrat Khanna mutually encourage each other to run for president in 2028.",
+   "summary_ko": "공화당 매시와 민주당 카나가 2028년 대선 출마를 서로 독려하고 있다.",
    "classified": true
   },
   {
@@ -961,8 +1427,8 @@
    ],
    "polarity": "ally",
    "confidence": 0.95,
-   "summary_en": "Rubio publicly defends Trump's Venezuela oil deals, showing alignment.",
-   "summary_ko": "루비오가 트럼프의 베네수엘라 석유 거래를 공개 옹호하며 지지 입장을 밝혔다.",
+   "summary_en": "Rubio publicly defends Trump's Venezuela oil policy, demonstrating direct support and alignment.",
+   "summary_ko": "루비오가 트럼프의 베네수엘라 석유 거래를 공개 옹호하며 직접적 지지와 연대를 보였다.",
    "classified": true
   },
   {
@@ -1083,7 +1549,7 @@
    "polarity": "ally",
    "confidence": 0.95,
    "summary_en": "Senator Jon Ossoff endorses AOC's bid for Schumer's Senate seat.",
-   "summary_ko": "존 오소프 상원의원이 슈머 의석에 도전하는 AOC를 지지했습니다.",
+   "summary_ko": "존 오소프 상원의원이 슈머 의석에 대한 AOC의 출마를 지지했다.",
    "classified": true
   },
   {
@@ -1101,29 +1567,9 @@
     "trump"
    ],
    "polarity": "feud",
-   "confidence": 0.95,
-   "summary_en": "Pelosi departs Congress viewing Trump's influence as 'darkness' while hoping for a new era.",
-   "summary_ko": "펠로시가 트럼프의 영향력을 '어둠'으로 규정하며 의회를 떠났다.",
-   "classified": true
-  },
-  {
-   "id": "sig-3bf559ea",
-   "date": "2026-12-09",
-   "source": "The Washington Post",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNclZVQ0JVR08yMGJrTVZ5MThoV2cwR21HdkljdkUyNEZidFRZenhlQjlxc09kSlRXT3ZCUURwVHdsdno0Sk1BOGo1dEwxazR3U0xKeGx5THBQU1ZsQmVWS2dULUZOaGZodmhCeldxUFZJRGxwbVRyUWdKdW83OS1MYTNYWXNlZTNEbk1DNTJTMmtjZTRFVVFZSDEyQS16TGkxVVhLcDA3QllKQjU2TEF0UVV5OXljeE9adXZBeTBiNVgycmhDWVQtVUF5QVU?oc=5",
-   "title": "Mike Pence says Jensen Huang should have ‘stayed gone,’ lambastes Trump over Nvidia - The Washington Post",
-   "people": [
-    "trump",
-    "pence"
-   ],
-   "pair": [
-    "pence",
-    "trump"
-   ],
-   "polarity": "feud",
-   "confidence": 0.95,
-   "summary_en": "Mike Pence criticizes Trump over Nvidia policy, saying Jensen Huang should have 'stayed gone.'",
-   "summary_ko": "마이크 펜스가 엔비디아 문제로 트럼프를 강하게 비판하며 젠슨 황이 '떠났어야 했다'고 주장했다.",
+   "confidence": 0.9,
+   "summary_en": "Pelosi criticizes Trump as 'darkness' while departing Congress, highlighting their adversarial relationship.",
+   "summary_ko": "펠로시가 의회를 떠나며 트럼프를 '어둠'이라 비판하며 적대적 관계를 드러냈다.",
    "classified": true
   },
   {
@@ -1142,8 +1588,8 @@
    ],
    "polarity": "ally",
    "confidence": 0.95,
-   "summary_en": "Pelosi announces reconciliation with Biden after 2024 election tensions during her farewell tour.",
-   "summary_ko": "펠로시가 고별 순회 중 2024년 대선 후유증으로 틀어졌던 바이든과의 관계 회복을 선언했다.",
+   "summary_en": "Pelosi announces reconciliation with Biden after 2024 election tensions, signaling restored alliance.",
+   "summary_ko": "펠로시가 2024년 선거 갈등 후 바이든과의 화해를 발표하며 동맹 복원을 알렸다.",
    "classified": true
   },
   {
@@ -1182,8 +1628,8 @@
    ],
    "polarity": "ally",
    "confidence": 0.9,
-   "summary_en": "Rubio aligns with Trump by slamming Zelenskyy as ungrateful over Ukraine stance.",
-   "summary_ko": "루비오가 젤렌스키를 '배은망덕'이라 비난하며 우크라이나 문제에서 트럼프와 입장을 같이했다.",
+   "summary_en": "Rubio aligns with Trump on Ukraine by criticizing Zelenskyy, showing coordination between them.",
+   "summary_ko": "루비오가 젤렌스키를 비판하며 우크라이나 문제에서 트럼프와 입장을 같이해 협력 관계를 보였다.",
    "classified": true
   },
   {
@@ -1201,9 +1647,9 @@
     "trump"
    ],
    "polarity": "feud",
-   "confidence": 0.9,
-   "summary_en": "Hillary Clinton criticizes Trump's deportation numbers compared to her husband's record.",
-   "summary_ko": "힐러리 클린턴이 트럼프의 추방 실적이 남편 빌 클린턴 때보다 적다고 비판했습니다.",
+   "confidence": 0.85,
+   "summary_en": "Hillary Clinton criticizes Trump's deportation record compared to her husband's administration.",
+   "summary_ko": "힐러리 클린턴이 트럼프의 추방 실적을 남편 행정부와 비교하며 비판했다.",
    "classified": true
   },
   {
@@ -1262,8 +1708,8 @@
    ],
    "polarity": "ally",
    "confidence": 0.95,
-   "summary_en": "Gavin Newsom fundraises for AOC, signaling support for her political future.",
-   "summary_ko": "개빈 뉴섬 캘리포니아 주지사가 AOC를 위한 모금 행사를 열며 지지를 표명했다.",
+   "summary_en": "Governor Newsom holds a fundraiser supporting AOC.",
+   "summary_ko": "뉴섬 주지사가 AOC를 위한 모금 행사를 개최했다.",
    "classified": true
   },
   {
@@ -1384,7 +1830,7 @@
    "polarity": "ally",
    "confidence": 0.85,
    "summary_en": "Fetterman endorses Ossoff as a top 2028 presidential contender.",
-   "summary_ko": "페터만이 오소프를 2028년 대선 유력 주자로 지지하며 추켜세웠다.",
+   "summary_ko": "페터만이 오소프를 2028년 대선 유력 주자로 지지한다.",
    "classified": true
   },
   {
@@ -1402,9 +1848,9 @@
     "schumer"
    ],
    "polarity": "ally",
-   "confidence": 0.85,
-   "summary_en": "Schumer expresses gladness about AOC's candidacy but stops short of endorsing her.",
-   "summary_ko": "슈머가 AOC 출마를 반기지만 지지는 유보했다.",
+   "confidence": 0.9,
+   "summary_en": "Schumer says he is glad AOC is running for his seat but does not endorse her.",
+   "summary_ko": "슈머가 AOC의 자신의 지역구 출마를 기쁘게 생각하지만 지지는 유보했다.",
    "classified": true
   },
   {
@@ -1503,8 +1949,8 @@
    ],
    "polarity": "feud",
    "confidence": 0.9,
-   "summary_en": "Elizabeth Warren positions herself to confront Trump and corporate America.",
-   "summary_ko": "엘리자베스 워렌이 트럼프와 기업 미국에 맞설 준비를 마쳤다.",
+   "summary_en": "Elizabeth Warren signals renewed confrontation with Trump and corporate interests.",
+   "summary_ko": "엘리자베스 워렌이 트럼프와 기업 미국에 맞설 준비가 됐다고 선언했다.",
    "classified": true
   },
   {
@@ -1523,8 +1969,8 @@
    ],
    "polarity": "ally",
    "confidence": 0.9,
-   "summary_en": "Haley Stevens, calling Trump strong, plans a White House meeting with him.",
-   "summary_ko": "헤일리 스티븐스가 트럼프의 강함을 칭찬하며 백악관 회동을 추진한다.",
+   "summary_en": "Democratic Rep. Haley Stevens plans White House meeting with Trump, praising his strength.",
+   "summary_ko": "민주당 헤일리 스티븐스 의원이 트럼프와 백악관 회동을 계획하며 그의 강인함을 칭찬했다.",
    "classified": true
   },
   {
@@ -1545,26 +1991,6 @@
    "confidence": 0.8,
    "summary_en": "Elon Musk says SpaceX shares may be included in children's Trump Accounts soon.",
    "summary_ko": "일론 머스크가 스페이스X 주식이 곧 자녀용 트럼프 계좌에 포함될 수 있다고 밝혔다.",
-   "classified": true
-  },
-  {
-   "id": "sig-384038a2",
-   "date": "2026-12-07",
-   "source": "CNN",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BUGZySmZqemlac3d4VmtsMFNINW0tdHB0cW1Damp2NTNvTE1YVUUtQVp2WVJqWFdkLWNsLW1ULWVfaS1ZUHRKWFlrU0hYUkJUbnZJanJnOTNOeGdCOTM2Nlo5ZHBlc01sdnl0UTNuYW9sREJNbmc?oc=5",
-   "title": "Haley Stevens plans to meet with Trump at White House this week - CNN",
-   "people": [
-    "trump",
-    "haley-nikki"
-   ],
-   "pair": [
-    "haley-nikki",
-    "trump"
-   ],
-   "polarity": "ally",
-   "confidence": 0.85,
-   "summary_en": "Haley Stevens plans to meet with Trump at the White House this week.",
-   "summary_ko": "헤일리 스티븐스가 이번 주 백악관에서 트럼프와 만날 계획이다.",
    "classified": true
   },
   {
@@ -1605,26 +2031,6 @@
    "confidence": 0.85,
    "summary_en": "Democrats' autopsy blames Biden's campaign for failing to position Harris for success.",
    "summary_ko": "민주당 선거 복기에서 바이든 캠프가 해리스를 제대로 지원하지 못했다는 비판이 나왔다.",
-   "classified": true
-  },
-  {
-   "id": "sig-74e24cb2",
-   "date": "2026-12-06",
-   "source": "ABC News",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdmtHM0RxaGtLV2x3NG1JRE90V3R5RjhGWUNuOUhoV0k3WVhwT0l5eGJGRzk5enh4SHN0NGxIV183Vm9yczNud2F0eElLanVlRXYyd1hkM2dCZ3hqV1lzRUFydGZ2ZVcySU9hLXAydzZ0VWpsV1RFZ3RMZFNWMUd2RlduMzY0OWwwb3BZ0gGQAUFVX3lxTE1rcTVhMGRWTlNtUHkyT19DNFk3TzBhVWVtQXZ6Tk5JRTN2TDhGOU9FX2tMTUc2cWhqZlhXSkRLZktGd053TDJtR1hLZDVMaEtTMnZlY2JJTTljUkVzSjNHUmk0RlZVT3R6UGxEM2t0eHhyUnVSSl8wOHkwd0VIYWFENmZ5b1B2a3lRWWl0QXdNeA?oc=5",
-   "title": "Jan. 6 should follow Trump 'to his grave,' Biden says in new memoir - ABC News - Breaking News, Latest News and Videos",
-   "people": [
-    "trump",
-    "biden"
-   ],
-   "pair": [
-    "biden",
-    "trump"
-   ],
-   "polarity": "feud",
-   "confidence": 0.95,
-   "summary_en": "Biden attacks Trump, saying January 6 should follow him to his grave.",
-   "summary_ko": "바이든이 1월 6일 사태가 트럼프를 무덤까지 따라가야 한다고 비난했다.",
    "classified": true
   },
   {
@@ -1684,8 +2090,8 @@
    ],
    "polarity": "feud",
    "confidence": 0.9,
-   "summary_en": "Sen. Tillis opposes Trump's effort to help Jensen Huang regain his position.",
-   "summary_ko": "틸리스 상원의원이 트럼프의 젠슨 황 복직 지원에 반대 입장을 밝혔다.",
+   "summary_en": "Senator Tillis publicly opposes Trump's intervention to help Jensen Huang regain his position.",
+   "summary_ko": "틸리스 상원의원이 젠슨 황 복직을 돕는 트럼프의 개입에 공개 반대했습니다.",
    "classified": true
   },
   {
@@ -1717,12 +2123,12 @@
    ],
    "pair": [
     "aoc",
-    "schumer"
+    "warren"
    ],
    "polarity": "ally",
-   "confidence": 0.9,
-   "summary_en": "Elizabeth Warren endorses AOC as a terrific replacement for Schumer in the Senate.",
-   "summary_ko": "엘리자베스 워런이 AOC를 슈머의 훌륭한 후임으로 지지했다.",
+   "confidence": 0.95,
+   "summary_en": "Elizabeth Warren endorses AOC as a strong Senate candidate to succeed Chuck Schumer.",
+   "summary_ko": "엘리자베스 워런이 AOC를 척 슈머 후임 상원의원 적임자로 지지했습니다.",
    "classified": true
   },
   {
@@ -1766,26 +2172,6 @@
    "classified": true
   },
   {
-   "id": "sig-c7ef1b98",
-   "date": "2026-12-06",
-   "source": "ABC News",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQejRNeDdaRXJuRV80M0kzSVR3b1hmcG1JZE9fTG1takY0dklqMC12MzlDT2x5S0lhQndBUTB6X0xzSDlDc0M4dWhSSzRaTGMyZkpmMUpJWVlqblNlRm9fT2RlVHlYcExrR2pqblg5YUlIb1pMcVhMbGtCVzJ0MlhPbW1xdmozNjVTRDBySmxCcm5MSFZxdHc4QklmcTFERVEwZ0NKWUxjUE5wWGEtWWxMbdIBtgFBVV95cUxQQ0pmMk1YV3NMSG5IOEg1VVV5TDdrYWdvN0pBaExDMW5HYXhoanJQNVBEcmt0NlMyaHZndUo3N2dFWDB1RnQ0VkhtQnp5Vk1DWl9ybXBTUnJzdkFPWFpYdWtzUmhaTV82Z1U4bkV1d1RYaGg2N0UyMGFMeUdJM21JVWpMb3lMbUc4bXRzT3ZBU0hWQkNHdnI0dHhMM2FfMHQxREJYRUdGN1o3S284WUZXRDBXUjh0Zw?oc=5",
-   "title": "Trump fires DHS secretary Kristi Noem, replaces her with Sen. Markwayne Mullin - ABC News - Breaking News, Latest News and Videos",
-   "people": [
-    "trump",
-    "noem"
-   ],
-   "pair": [
-    "noem",
-    "trump"
-   ],
-   "polarity": "feud",
-   "confidence": 0.95,
-   "summary_en": "Trump fires DHS Secretary Kristi Noem and replaces her with Sen. Markwayne Mullin.",
-   "summary_ko": "트럼프가 크리스티 노엄 국토안보부 장관을 해임하고 마크웨인 멀린 상원의원으로 교체했습니다.",
-   "classified": true
-  },
-  {
    "id": "sig-a1748cf9",
    "date": "2026-12-06",
    "source": "The Hill",
@@ -1806,46 +2192,6 @@
    "classified": true
   },
   {
-   "id": "sig-ae5e073b",
-   "date": "2026-12-06",
-   "source": "ABC News",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSkE0Q0dzei1mbEZwUE53RG5EZEpGQjc5MC05eVloTHNwd0t2Mi1rUkVaXzY0SE9yUmlNN0hSa3VFdm1FZTJCc0NiT3ZhdmpKNDJxWVhZRG84c2xvRHFUTE9HN1Mya3FjdkdZcC01RmwtM3ppN0FsaEV2SEZ2OGI3N2Fla2Njb0dhNDRPMWx5eF9qYU9zOUZ0dnhQcl9VU28zSW5ub2NjajMyekh1aWdv0gG0AUFVX3lxTE5DaXJTbjE0WGlwcEI1QnplQ3IzdnVUblhHcVNpb0ZlVWk4YVBTZUdLUVRGN0JfN2xTSFFOUlZfR3Z1VFd5dUpSX3plM0RzNHNFWW55WEpZbGZYVHhpSUxFMkpsWmoxWmtzNWxPRUc5MElNVGVzMGlPb3oxUjFpSVc5dDFLa2Q2bWM0TlF0YnVCby16dFBHRTRDcmFIWjludjJhR19IVmxGQU5HRWItOGVBTXdDXw?oc=5",
-   "title": "Bill Clinton blasts Republicans for deposing Hillary, says 'I did nothing wrong' - ABC News - Breaking News, Latest News and Videos",
-   "people": [
-    "hillary",
-    "bill-clinton"
-   ],
-   "pair": [
-    "bill-clinton",
-    "hillary"
-   ],
-   "polarity": "ally",
-   "confidence": 0.95,
-   "summary_en": "Bill Clinton defends Hillary Clinton by attacking Republicans who deposed her.",
-   "summary_ko": "빌 클린턴이 힐러리 클린턴을 축출한 공화당을 비난하며 그녀를 옹호했다.",
-   "classified": true
-  },
-  {
-   "id": "sig-71ceff5f",
-   "date": "2026-12-06",
-   "source": "ABC News",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMlF6RlZzSWU5aXFxWkNoR1IyUnRIY2NVeXFsejhreTV4ajQwUlh6SDhVdmZHblFtQzY5VFlPbVZTYjU3UWRFRFItOWROdEtvdjU1U0J5b19Hb042ZVZZOFRIVE11T0p5TTJYT1dWRi1TTC0teXVyQTI3ZEttOXR0alFIWnhiQnRxWjVJQjJNSjJxX2xlZVVQQllNZGo4UdIBowFBVV95cUxNaGdYajUtQXotMFpXWGI2NXpPQlJIU2g2TGxkd1YycUpPVGhBYUJmY1lBUDROZi1PLUJic0dKWkVRRzlyTHZNZmpfNG1mTTg1Vk9lbmhBRTF4RFQ5ZVBja0l1c1FhekstWGlTT0ZFZDU5bUJfd3hhSE92eVlmUm5zT0R6eEluX1lUYmkxWXNHQi1LMlctQUQzSUFZRElkbGs0VFZR?oc=5",
-   "title": "Trump replacing Pam Bondi as attorney general, Todd Blanche to step in - ABC News - Breaking News, Latest News and Videos",
-   "people": [
-    "trump",
-    "bondi"
-   ],
-   "pair": [
-    "bondi",
-    "trump"
-   ],
-   "polarity": "feud",
-   "confidence": 0.9,
-   "summary_en": "Trump replaces Pam Bondi as attorney general with Todd Blanche.",
-   "summary_ko": "트럼프가 팸 본디 법무장관을 토드 블랑슈로 교체했습니다.",
-   "classified": true
-  },
-  {
    "id": "sig-17531c10",
    "date": "2026-12-06",
    "source": "ABC News",
@@ -1863,26 +2209,6 @@
    "confidence": 0.85,
    "summary_en": "Trump has discussed removing Pam Bondi as attorney general, sources say.",
    "summary_ko": "소식통에 따르면 트럼프가 팸 본디 법무장관 해임을 논의했습니다.",
-   "classified": true
-  },
-  {
-   "id": "sig-74cec2c5",
-   "date": "2026-12-06",
-   "source": "ABC News",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWW9TNGl2ei1tS1JmazJ5eEFhV0RhQjlNb2RaNnZXYl9zMGQzbndoZWdwOXRHNGFnM2t2LUJueC1keXhTYy1xazVQLVI2SllWUDVNYTdtdUVOWVBJalVPaDBLNW9EcHlveVlvbDZ2ZE5oa19yQ3B2N1pHWjFuUTFvWmlFRndqRW0yZ3Q0dWVNemlfSVEtN3JYcU9fdktoWV9FZDFSNmowT29HZmNlTlHSAbMBQVVfeXFMTWdtN1R6ZW1qemxnck1famJyT0F4eXQtRW1xVUtTakt6ckNzRVhabkRxWHlrU0ZoS05oVEQyT3BEck1Ic1ZqNTd3bmUyemVkY3ktZHlka1lBYkNBdEY0OFBCYTlxZjV6dXJteHc0YXhQejhNYzhLTGtlZU5ZcnZUM2dmRnRsNFNKbVczbHBCcl81NUJUY1hLNkpHNTV6R0RkdHM5dWZ2ZjBtWGN2cTFTLXV0Ujg?oc=5",
-   "title": "Trump-endorsed Rep. Mike Collins wins Georgia GOP runoff to take on Democratic Sen. Jon Ossoff: AP projects - ABC News - Breaking News, Latest News and Videos",
-   "people": [
-    "collins-susan",
-    "ossoff"
-   ],
-   "pair": [
-    "collins-susan",
-    "ossoff"
-   ],
-   "polarity": "feud",
-   "confidence": 0.85,
-   "summary_en": "Trump-endorsed Mike Collins wins Georgia GOP runoff to challenge Senator Jon Ossoff.",
-   "summary_ko": "트럼프가 지지한 마이크 콜린스가 조지아 공화당 결선에서 승리해 오소프 상원의원에게 도전한다.",
    "classified": true
   },
   {
@@ -1926,26 +2252,6 @@
    "classified": true
   },
   {
-   "id": "sig-7ec9bea3",
-   "date": "2026-12-05",
-   "source": "ABC News",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNnBlMktCX0l6dTFDZjI3eDd0aXgyVjJVcUNubVNCb1VpQXNSWDdQV1p5SDI0WHBabDdfUmJJSWlPZUZVV1htYk5tTzB4YkFqOWJNM09zVWdVeEdzYVlyeU56OFVDT1Q1d3dxanUwVVkzbjZHQ2dtdmZ6YnhJU3lCT0pWdnhyNGFDZU1Jemd0aFl0Vlh6WjB0clRZSFBzblA2TDlhbjY0SdIBrAFBVV95cUxPZ3B0WU1fQzRCZlowU1dNVTFRRlFnVmMzT09yakxhN2RWamFrUmwtcjdsTXR1OHFvcTZ0N0ROdENJeGhkUEh0RFVZQlprczJwSU5kTWZsOXBzWnpxWVJCX2NtUlFJR2JyNGh3NVhhemthYndrQm9kb0JxWEwxaG5NSW9mQmtqVXhoNmRYaTM5X2xpbWJ5a0FuZUY5TVc2Ylp6NkNOQWZUdnNVWXpK?oc=5",
-   "title": "Maine Republican Sen. Susan Collins and Democrat Troy Jackson spar over Trump, trade and abortion in Senate Debate - ABC News - Breaking News, Latest News and Videos",
-   "people": [
-    "trump",
-    "collins-susan"
-   ],
-   "pair": [
-    "collins-susan",
-    "trump"
-   ],
-   "polarity": "feud",
-   "confidence": 0.85,
-   "summary_en": "Susan Collins spars with Democrat Troy Jackson over Trump, trade and abortion.",
-   "summary_ko": "수전 콜린스가 트럼프, 무역, 낙태 문제를 두고 민주당 트로이 잭슨과 설전을 벌였습니다.",
-   "classified": true
-  },
-  {
    "id": "sig-6949535b",
    "date": "2026-12-05",
    "source": "The Hill",
@@ -1983,26 +2289,6 @@
    "confidence": 0.95,
    "summary_en": "Hillary Clinton says she looks forward to the prosecution of Elon Musk and his 'Muskrats' at DOGE.",
    "summary_ko": "힐러리 클린턴이 일론 머스크와 그의 '머스크랫'들이 도지(DOGE)에서 기소되기를 기대한다고 밝혔다.",
-   "classified": true
-  },
-  {
-   "id": "sig-93635766",
-   "date": "2026-12-05",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbkRkZGp5SkcwR193c0RhZ0lROFVWMWJuZGdGQUFfQXJ5aWlTUDFiN1BSSEltSlg2emQwS1hnRFl4TkRJWnNNWTMtOVdKR2ljRzc5bWtadlAzUWxUcWxQR2txNDJRUlFnSFNsckU0ZjB5dl9odEJLcEtGaVZaTzNPNGNRUGM4d2hwWTFSWEFkdWk3Y2dzNWMtZmpUVG40cXFaTU5oN3RLQlNTeUVvVjlNOUlTbmhrNExHT3c?oc=5",
-   "title": "Senator Warren calls Trump ownership of Nvidia stock 'huge corruption scandal' - Reuters",
-   "people": [
-    "trump",
-    "warren"
-   ],
-   "pair": [
-    "trump",
-    "warren"
-   ],
-   "polarity": "feud",
-   "confidence": 0.95,
-   "summary_en": "Warren accuses Trump of corruption over Nvidia stock ownership.",
-   "summary_ko": "워렌이 트럼프의 엔비디아 주식 보유를 '거대 부패 스캔들'로 비난했다.",
    "classified": true
   },
   {
@@ -2063,6 +2349,26 @@
    "confidence": 0.7,
    "summary_en": "Trump expresses support for Jensen Huang during an interview with Kaitlan Collins.",
    "summary_ko": "트럼프가 케이틀란 콜린스와의 인터뷰에서 젠슨 황에 대한 지지를 표명했다.",
+   "classified": true
+  },
+  {
+   "id": "sig-93635766",
+   "date": "2026-12-04",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbkRkZGp5SkcwR193c0RhZ0lROFVWMWJuZGdGQUFfQXJ5aWlTUDFiN1BSSEltSlg2emQwS1hnRFl4TkRJWnNNWTMtOVdKR2ljRzc5bWtadlAzUWxUcWxQR2txNDJRUlFnSFNsckU0ZjB5dl9odEJLcEtGaVZaTzNPNGNRUGM4d2hwWTFSWEFkdWk3Y2dzNWMtZmpUVG40cXFaTU5oN3RLQlNTeUVvVjlNOUlTbmhrNExHT3c?oc=5",
+   "title": "Senator Warren calls Trump ownership of Nvidia stock 'huge corruption scandal' - Reuters",
+   "people": [
+    "trump",
+    "warren"
+   ],
+   "pair": [
+    "trump",
+    "warren"
+   ],
+   "polarity": "feud",
+   "confidence": 0.98,
+   "summary_en": "Senator Warren accuses Trump's Nvidia stock ownership of being a massive corruption scandal.",
+   "summary_ko": "워런 상원의원이 트럼프의 엔비디아 주식 보유를 '거대한 부패 스캔들'로 규정하며 비판했습니다.",
    "classified": true
   },
   {
@@ -2140,9 +2446,9 @@
     "warnock"
    ],
    "polarity": "feud",
-   "confidence": 0.9,
-   "summary_en": "Warnock and Trump trade words over Nvidia CEO Senate hearing.",
-   "summary_ko": "워녹과 트럼프가 엔비디아 CEO 상원 청문회를 두고 설전을 벌였다.",
+   "confidence": 0.95,
+   "summary_en": "Senator Warnock and former President Trump exchange criticisms over Nvidia CEO Jensen Huang's Senate hearing.",
+   "summary_ko": "워녹 상원의원과 트럼프 전 대통령이 엔비디아 CEO 젠슨 황의 상원 청문회를 두고 설전을 벌였습니다.",
    "classified": true
   },
   {
@@ -2160,9 +2466,9 @@
     "trump"
    ],
    "polarity": "feud",
-   "confidence": 0.9,
-   "summary_en": "Trump calls Tillis subpoena of Lutnick 'insulting' over Nvidia scandal.",
-   "summary_ko": "트럼프가 틸리스의 러트닉 소환장을 '모욕적'이라며 반발했다.",
+   "confidence": 0.95,
+   "summary_en": "Trump calls Senator Tillis's subpoena of Commerce Secretary Lutnick over the Nvidia matter 'insulting.'",
+   "summary_ko": "트럼프가 틸리스 상원의원의 러트닉 상무장관 소환을 '모욕적'이라며 반발했습니다.",
    "classified": true
   },
   {
@@ -2321,8 +2627,8 @@
    ],
    "polarity": "ally",
    "confidence": 0.9,
-   "summary_en": "Trump publicly supports Hegseth amid growing scrutiny.",
-   "summary_ko": "트럼프가 헤그세스에 대한 지지를 표명했습니다.",
+   "summary_en": "Trump publicly stands by Hegseth amid growing scrutiny of the Pentagon chief.",
+   "summary_ko": "트럼프가 국방장관 헤그세스에 대한 감시가 커지는 가운데 공개적으로 지지를 표명했다.",
    "classified": true
   },
   {
@@ -2340,9 +2646,9 @@
     "trump"
    ],
    "polarity": "feud",
-   "confidence": 0.95,
-   "summary_en": "Tom Cotton breaks with Trump, signaling opposition to the former president.",
-   "summary_ko": "톰 코튼이 트럼프와 결별하며 전 대통령에 대한 반대 입장을 시사했습니다.",
+   "confidence": 0.9,
+   "summary_en": "Tom Cotton turns against Trump, signaling a break in their alliance.",
+   "summary_ko": "톰 코튼이 트럼프에게 등을 돌리며 동맹 관계에 균열이 생겼다.",
    "classified": true
   },
   {
@@ -2407,6 +2713,26 @@
    "classified": true
   },
   {
+   "id": "sig-aa633927",
+   "date": "2026-12-03",
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KSk5USkd4UzNMYWZSdnRxOVQwWXRHWUczSXVaZVVBbXMyMWF2SHNHcGRKWjVhOU5kd0w3WXBiU01TRThlajM5Q0Z4ekl2ZmRFa2tGcjVJMFNmanF6eElsSG5ScWR4ZFB3WDY3azJWTjQtVFBXa002eTVGRQ?oc=5",
+   "title": "Trump and Jeffries Talk Health Care and Immigration in Cordial Call - The New York Times",
+   "people": [
+    "trump",
+    "jeffries"
+   ],
+   "pair": [
+    "jeffries",
+    "trump"
+   ],
+   "polarity": "ally",
+   "confidence": 0.9,
+   "summary_en": "Trump and Jeffries held a cordial phone call discussing health care and immigration.",
+   "summary_ko": "트럼프와 제프리스가 건강보험과 이민 문제를 논의하며 우호적인 통화를 가졌다.",
+   "classified": true
+  },
+  {
    "id": "sig-beac75a7",
    "date": "2026-12-02",
    "source": "The Washington Post",
@@ -2422,8 +2748,8 @@
    ],
    "polarity": "feud",
    "confidence": 0.8,
-   "summary_en": "Trump privately explores replacing Hegseth, signaling dissatisfaction with his Pentagon chief.",
-   "summary_ko": "트럼프가 헤그세스 국방장관 교체를 측근들과 논의하며 불신을 드러냈다.",
+   "summary_en": "Trump privately asks allies about potential replacements for Hegseth at the Pentagon.",
+   "summary_ko": "트럼프가 측근들에게 국방장관 헤그세스의 후임자를 물색하고 있다.",
    "classified": true
   },
   {
@@ -2441,9 +2767,9 @@
     "trump"
    ],
    "polarity": "ally",
-   "confidence": 0.9,
-   "summary_en": "Trump administration action on ultraprocessed foods delivers a policy win for RFK Jr.",
-   "summary_ko": "트럼프 행정부의 초가공식품 정의 추진이 RFK 주니어의 정책적 승리로 이어졌다.",
+   "confidence": 0.85,
+   "summary_en": "Trump administration defines ultraprocessed foods, delivering a policy win for RFK Jr.",
+   "summary_ko": "트럼프 행정부가 초가공식품을 정의하며 RFK 주니어에게 정책적 승리를 안겼다.",
    "classified": true
   },
   {
@@ -2702,8 +3028,8 @@
    ],
    "polarity": "feud",
    "confidence": 0.9,
-   "summary_en": "Khanna publicly criticizes Vance over the Huang reinstatement, demanding accountability.",
-   "summary_ko": "카나는 황 재임용 문제로 밴스를 공개 비판하며 책임을 요구했다.",
+   "summary_en": "Khanna criticizes Vance, saying he has much to answer for over the Huang reinstatement.",
+   "summary_ko": "카나가 황 재임용 건으로 밴스가 해명할 것이 많다고 비판했다.",
    "classified": true
   },
   {
@@ -2743,8 +3069,8 @@
    ],
    "polarity": "ally",
    "confidence": 0.9,
-   "summary_en": "Trump calls Schumer, signaling potential cooperation in the new Congress.",
-   "summary_ko": "트럼프가 슈머에게 전화해 신규 의회에서의 협력 가능성을 시사했습니다.",
+   "summary_en": "Trump calls Schumer to discuss potential legislative deals in the new Congress.",
+   "summary_ko": "트럼프가 슈머에게 전화해 신규 의회에서의 입법 거래 가능성을 논의했다.",
    "classified": true
   },
   {
@@ -2762,9 +3088,9 @@
     "vance"
    ],
    "polarity": "ally",
-   "confidence": 0.85,
-   "summary_en": "Vance aligns his future GOP vision with Trump's promises and legacy.",
-   "summary_ko": "밴스가 공화당의 미래 비전을 트럼프의 약속과 유산에 맞추고 있다.",
+   "confidence": 0.9,
+   "summary_en": "Vance builds his future GOP path by embracing Trump's promises and legacy.",
+   "summary_ko": "밴스가 트럼프의 공약과 유산을 수용하며 공화당의 미래 경로를 구축합니다.",
    "classified": true
   },
   {
@@ -2802,9 +3128,9 @@
     "trump"
    ],
    "polarity": "ally",
-   "confidence": 0.75,
-   "summary_en": "Rubio manages the Nvidia scandal while balancing China hawk stance and loyalty to Trump.",
-   "summary_ko": "루비오가 엔비디아 스캔들을 관리하며 대중 강경파 입장과 트럼프 충성심 사이에서 균형 잡다.",
+   "confidence": 0.85,
+   "summary_en": "Rubio manages Nvidia controversy while balancing China hawk stance and loyalty to Trump.",
+   "summary_ko": "루비오가 엔비디아 논란을 관리하며 대중 강경파 입장과 트럼프 충성 사이에서 균형을 잡습니다.",
    "classified": true
   },
   {
@@ -2842,9 +3168,9 @@
     "schumer"
    ],
    "polarity": "feud",
-   "confidence": 0.85,
-   "summary_en": "Markey reveals he voted against Schumer for Senate Democratic leader, backing Van Hollen instead.",
-   "summary_ko": "마키는 슈머 대신 반 홀렌에게 투표했음을 밝히며 슈머 재선에 반대했다.",
+   "confidence": 0.95,
+   "summary_en": "Markey reveals he voted for Van Hollen instead of Schumer for Senate Democratic leader.",
+   "summary_ko": "마키가 상원 민주당 원내대표 선거에서 슈머 대신 반 홀렌에게 투표했다고 밝혔다.",
    "classified": true
   },
   {
@@ -2862,29 +3188,9 @@
     "schumer"
    ],
    "polarity": "feud",
-   "confidence": 0.9,
-   "summary_en": "Markey confirms voting for Van Hollen over Schumer in the leadership race.",
-   "summary_ko": "마키는 원내대표 경선에서 슈머 대신 반 홀렌을 지지했음을 확인했다.",
-   "classified": true
-  },
-  {
-   "id": "sig-38ee942c",
-   "date": "2026-12-01",
-   "source": "NPR",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdTFVSWo3NVRIeUJwTEs0Wi1aWTN3VlRsVGhNcVRsRC1BX3hpUXZkU2lsbGlRekZZdFF4MlVGbks2S1l0VG1JMUpIeGE3VzJvY2U0MUhOcFFGX3FBbGduODQwZHhmTXoxbVhncGZyNjFGMWFyLVJqX1R1MWdlbzFkbmN4TDdhcExjYVcxYjJJcWRyV3RsMndRSENva3lPcTdpXzdwOXlR?oc=5",
-   "title": "Schumer wins leadership vote. Does he 'see the writing on the wall'? Sanders aide asks - NPR",
-   "people": [
-    "schumer",
-    "sanders"
-   ],
-   "pair": [
-    "sanders",
-    "schumer"
-   ],
-   "polarity": "feud",
-   "confidence": 0.75,
-   "summary_en": "A Sanders aide questions Schumer's leadership future after his vote win.",
-   "summary_ko": "샌더스 보좌관이 슈머의 리더십 투표 승리 후 그의 정치적 미래를 의심하다.",
+   "confidence": 0.95,
+   "summary_en": "Markey confirms voting against Schumer in the Senate Democratic leadership race.",
+   "summary_ko": "마키가 상원 민주당 지도부 경선에서 슈머에게 반대표를 던졌다고 확인했다.",
    "classified": true
   },
   {
@@ -2942,9 +3248,9 @@
     "trump"
    ],
    "polarity": "ally",
-   "confidence": 0.8,
-   "summary_en": "Trump appoints an RFK Jr. ally to temporarily lead the FDA.",
-   "summary_ko": "트럼프 행정부가 RFK 주니어 측근을 임시 FDA 국장으로 임명하다.",
+   "confidence": 0.9,
+   "summary_en": "Trump administration appoints an RFK Jr. ally as temporary FDA chief, signaling alignment.",
+   "summary_ko": "트럼프 행정부가 RFK 주니어 측근을 임시 FDA 국장으로 임명하며 연대를 시사했습니다.",
    "classified": true
   }
  ]

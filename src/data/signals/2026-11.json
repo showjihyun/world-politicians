@@ -83,26 +83,6 @@
    "classified": true
   },
   {
-   "id": "sig-a8320010",
-   "date": "2026-11-30",
-   "source": "Fox News",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPU1hfUjBLdnFZTVM4LXRBZWRQWDBxVjVseFA5c2wtM0VucGNVc1Awd1A2RkV6NjVaUHA3NElnS1Z1NklmV3lnd2pxclJ3VkJrMGtFTUdPbXJqQXYyUVUyc3BiQzRPaU1DZG5NekhwaXMyc2sySFBXN3FJUG5aM1BvSnU4VDg1akdxNjVaMEozUy05aTBsNTlYRlVwdmdmb1ZlTFhpeG9qLTNNTGY0Ui1yQzdUQWowOHJpZGVMRDJTMFhzMllKUG4w0gHMAUFVX3lxTE90MVFWT3pzemZtSk9RVmVTOVM5VFE1M3lUSnJrdmpDRFVmSzVRX0cwVk43eEFNcHo0WEE3N0szYWFiV01CSGkxOXBNTmlZSTdjRWJJbjVRU2ZpZGd0Q0tUdU1taDZqR3VhTDlNVUowenQtNzRqYzhmTDRSNlc2dmVjUEVySlpyQnQ3Wk1yd0FSQ3oxeGJIaUNET29mV1k0SUdnS2FYcG5ud25aZ01UM1lFRVk0Q0lhNXhvRGNlcW1MbjBVRHJjeGFsMlhWUg?oc=5",
-   "title": "Ro Khanna, Pelosi on notice as Republican pushes harshest possible punishment for insider trading in Congress - Fox News",
-   "people": [
-    "pelosi",
-    "khanna"
-   ],
-   "pair": [
-    "khanna",
-    "pelosi"
-   ],
-   "polarity": "feud",
-   "confidence": 0.75,
-   "summary_en": "Republican push for harsh insider trading punishment puts Pelosi and Khanna on notice.",
-   "summary_ko": "공화당의 강력한 내부자거래 처벌 추진으로 펠로시와 칸나가 표적이 됐다.",
-   "classified": true
-  },
-  {
    "id": "sig-f492a400",
    "date": "2026-11-30",
    "source": "The Hill",
@@ -137,9 +117,9 @@
     "trump"
    ],
    "polarity": "ally",
-   "confidence": 0.95,
-   "summary_en": "Trump appoints RFK Jr. ally Sara Brenner as acting FDA commissioner.",
-   "summary_ko": "트럼프가 RFK 주니어 측근 사라 브레너를 FDA 임시 국장으로 임명했다.",
+   "confidence": 0.9,
+   "summary_en": "Trump appoints RFK Jr. ally Dr. Sara Brenner as acting FDA commissioner.",
+   "summary_ko": "트럼프 행정부가 RFK 주니어의 측근인 사라 브레너 박사를 임시 FDA 국장으로 임명했다.",
    "classified": true
   },
   {
@@ -197,9 +177,9 @@
     "trump"
    ],
    "polarity": "ally",
-   "confidence": 0.9,
-   "summary_en": "Haley says GOP cannot return to pre-Trump era, aligning with his influence.",
-   "summary_ko": "헤일리가 공화당은 트럼프 이전으로 돌아갈 수 없다고 말해 그의 영향력을 인정했다.",
+   "confidence": 0.85,
+   "summary_en": "Haley reiterates in a full interview that the GOP cannot go back to before Trump.",
+   "summary_ko": "헤일리가 전체 인터뷰에서 공화당이 트럼프 이전으로 돌아갈 수 없다고 재차 강조했다.",
    "classified": true
   },
   {
@@ -240,6 +220,26 @@
    "confidence": 0.85,
    "summary_en": "Vance plays golf with Trump in Florida.",
    "summary_ko": "밴스가 플로리다에서 트럼프와 골프를 치다.",
+   "classified": true
+  },
+  {
+   "id": "sig-4525a576",
+   "date": "2026-11-28",
+   "source": "The Hill",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY053enVHVjFURWxFaWJ2V0xFT0pLbWxMTTVfNTZ1Q2V4QncxN2NmcHg4amYxWjlzUVZGa3FPb0xQV0ZYVkhaazl6dGFSVHI0NzBYYWVoNk54QU9KS2lITWVEbm1iVEhPbTAzb0dtNm5pcHZ1VEpYSG81cjRiZnNVQzJjRkhONEJUY3RkUWxtSdIBlAFBVV95cUxPN2tydnVtd0NSY0RWMWd5cnJlUmkyUHJzdFNYNV9Cd21yb3RfeUlpaWdIQkZQM0h2cU4tNTkwYThvdnNEMlozRV9PRVd2YldxSnE4MDQzN1QwSjVPTkdmTjBQcGd1M2NsdEZuY29WUVAxOFRQeTN2c044WmpyS2xCMDllbDdXRkxWZ2pOSE1rNWFCUGNR?oc=5",
+   "title": "Beshear floats Ossoff to replace Schumer as majority leader - The Hill",
+   "people": [
+    "schumer",
+    "ossoff"
+   ],
+   "pair": [
+    "ossoff",
+    "schumer"
+   ],
+   "polarity": "feud",
+   "confidence": 0.75,
+   "summary_en": "Beshear suggests Ossoff should replace Schumer as Senate majority leader, implying a challenge.",
+   "summary_ko": "베시어는 오소프가 슈머를 대신해 상원 원내대표가 되어야 한다고 제안하며 도전을 시사했다.",
    "classified": true
   },
   {
@@ -301,6 +301,27 @@
    "confidence": 0.8,
    "summary_en": "Trump and Bush made secret Thanksgiving trips to war zones together.",
    "summary_ko": "트럼프와 부시가 추수감사절에 전쟁 지대를 비밀리에 함께 방문했다."
+  },
+  {
+   "id": "sig-2d385cbc",
+   "date": "2026-11-27",
+   "source": "Axios",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XUDl6RG9JYjlNOHN4MlNkem1IbnRweGVqZUxuUlE4M2Y0RXdZbkxPZ3F4N01nVjktdjJCcHJIbkhIa2paQklGNTRvWXR5eWlNMTZQY1JxLURiQjhYcUUzUVlEbFdndXpfRzgzVFQ5RVlUUQ?oc=5",
+   "title": "Vance and Rubio learn the price of loyalty to Trump - Axios",
+   "people": [
+    "trump",
+    "vance",
+    "rubio"
+   ],
+   "pair": [
+    "trump",
+    "vance"
+   ],
+   "polarity": "feud",
+   "confidence": 0.8,
+   "summary_en": "Axios reports Vance and Rubio face political costs for their loyalty to Trump.",
+   "summary_ko": "악시오스는 밴스와 루비오가 트럼프에 대한 충성심의 정치적 대가를 치르고 있다고 보도했다.",
+   "classified": true
   },
   {
    "id": "sig-2594837d",
@@ -378,8 +399,8 @@
    ],
    "polarity": "feud",
    "confidence": 0.9,
-   "summary_en": "Sen. Schmitt calls for a DOJ probe into Biden initiatives revealed by a USAID file dump.",
-   "summary_ko": "슈미트 의원이 USAID 문건 공개로 드러난 바이든 행정부 이니셔티브에 대한 법무부 수사를 촉구했다.",
+   "summary_en": "Sen. Schmitt calls for a DOJ probe into Biden initiatives revealed in a USAID file dump.",
+   "summary_ko": "슈미트 상원의원이 USAID 파일 유출로 드러난 바이든 이니셔티브에 대한 법무부 수사를 촉구했다.",
    "classified": true
   },
   {
@@ -675,9 +696,9 @@
     "shapiro"
    ],
    "polarity": "feud",
-   "confidence": 0.9,
-   "summary_en": "Shapiro accuses Biden of not doing enough to rein in Netanyahu.",
-   "summary_ko": "샤피로가 바이든이 네타냐후를 충분히 제어하지 못한다고 비난했다.",
+   "confidence": 0.95,
+   "summary_en": "Pennsylvania Governor Josh Shapiro criticizes President Biden for insufficient pressure on Israeli Prime Minister Netanyahu.",
+   "summary_ko": "조시 샤피로 펜실베이니아 주지사가 바이든 대통령이 네타냐후 이스라엘 총리를 충분히 압박하지 않는다고 비판했습니다.",
    "classified": true
   },
   {
@@ -962,11 +983,11 @@
    "classified": true
   },
   {
-   "id": "sig-7ec6db41",
+   "id": "sig-6e47fdb4",
    "date": "2026-11-24",
    "source": "Fox News",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX1ViQm51VVJWQ28weXVGclVlUjcyMlAxclE1Y1FobnR2RVlWckNydEpNbFNpNmlCTTd0YVlpSGJhcmZOeVJuenVCaFd2elVaeGhuc0YtbmszMWhKcUhMekFORzRFZmd1MVpBb1FzNnlpWi1HMHc5dkRqN0N1SHowSlNUUjhVYWtybkFleVRHa093Y0c1QTZaSFowcS1uMGxadTN2VVQ5enB3MHpyZl92QWEwUTN5YjRk0gG-AUFVX3lxTE1QUElvVXFTUjlTdkw2WVp0QlFrVktfbzlfMExMUnhnaEs0empEMjdXQ1BxeHhYOWh6RHlIcDJobWk0RmVhb3lLZVA3cm04OU52ZlJYWDZ5QXM0NDNxekZyUkpWT1JpUU9OcWJJMnpFcEoxTkVjVU9MMWZELV9ldWxsMno3OURyUjVyT2V4and2RmxWRHIzSGpfd3QyTEh3MVlyOU0xTGJjSDN5ZjU5SFBUT3huUFpDNThTOHQ0ZWc?oc=5",
-   "title": "Obama judge's Omar warrant unsealing directly contradicts his own decision in Trump case - Fox News",
+   "title": "Obama judge's Omar warrant unsealing directly contradicts his own decision in Trump case, DOJ says - Fox News",
    "people": [
     "trump",
     "obama"
@@ -976,9 +997,9 @@
     "trump"
    ],
    "polarity": "feud",
-   "confidence": 0.75,
-   "summary_en": "Fox News highlights an Obama-appointed judge's ruling contradicting a prior Trump case decision.",
-   "summary_ko": "폭스뉴스는 오바마 임명 판사의 판결이 트럼프 사건 기존 판결과 모순된다고 보도한다.",
+   "confidence": 0.85,
+   "summary_en": "DOJ says an Obama-appointed judge's ruling in the Omar case contradicts his prior decision in the Trump case.",
+   "summary_ko": "DOJ는 오바마 지명 판사의 오마르 사건 판결이 트럼프 사건에서의 기존 판결과 모순된다고 밝혔다.",
    "classified": true
   },
   {
@@ -997,8 +1018,8 @@
    ],
    "polarity": "ally",
    "confidence": 0.9,
-   "summary_en": "Trump enlists Vance to lobby Nvidia for Jensen Huang's return.",
-   "summary_ko": "트럼프가 밴스에게 엔비디아의 젠슨 황 복귀를 설득해달라고 요청했다.",
+   "summary_en": "Trump asked Vance to help persuade Nvidia to bring back Jensen Huang.",
+   "summary_ko": "트럼프가 밴스에게 엔비디아의 젠슨 황 복귀 설득을 돕도록 요청했습니다.",
    "classified": true
   },
   {
@@ -1036,9 +1057,9 @@
     "trump"
    ],
    "polarity": "feud",
-   "confidence": 0.95,
-   "summary_en": "Trump and Newsom clash over death row commutations.",
-   "summary_ko": "트럼프와 뉴섬이 사형수 감형 문제를 놓고 충돌했다.",
+   "confidence": 0.98,
+   "summary_en": "Trump and Newsom clash over the commutation of death row sentences in California.",
+   "summary_ko": "트럼프와 뉴섬 주지사가 캘리포니아 사형수 감형 문제를 놓고 충돌했습니다.",
    "classified": true
   },
   {
@@ -1096,9 +1117,9 @@
     "trump"
    ],
    "polarity": "feud",
-   "confidence": 0.9,
-   "summary_en": "Trump attacks Newsom over death row commutations using the DOJ as a backdrop.",
-   "summary_ko": "트럼프가 DOJ를 배경으로 뉴섬의 사형수 감형을 공격했다.",
+   "confidence": 0.98,
+   "summary_en": "Trump leverages a DOJ event to criticize Newsom's death penalty commutations.",
+   "summary_ko": "트럼프가 법무부 행사를 배경으로 뉴섬의 사형 감형 조치를 비난했습니다.",
    "classified": true
   },
   {
@@ -1297,9 +1318,9 @@
     "trump"
    ],
    "polarity": "feud",
-   "confidence": 0.9,
-   "summary_en": "Governor Moore criticizes Trump's Nvidia actions as troubling and problematic.",
-   "summary_ko": "무어 주지사가 트럼프의 엔비디아 조치를 우려스럽고 문제적이라고 비판했다.",
+   "confidence": 0.95,
+   "summary_en": "Maryland Governor Wes Moore strongly criticizes Trump's actions regarding Nvidia.",
+   "summary_ko": "웨스 무어 메릴랜드 주지사가 트럼프의 엔비디아 관련 조치를 강하게 비판했습니다.",
    "classified": true
   },
   {
@@ -1319,7 +1340,7 @@
    "polarity": "feud",
    "confidence": 0.98,
    "summary_en": "Trump attacks Governor Newsom over death row commutations during a Justice Department speech.",
-   "summary_ko": "트럼프가 법무부 연설에서 개빈 뉴섬 주지사의 사형수 감형 조치를 강하게 비난했습니다.",
+   "summary_ko": "트럼프가 법무부 연설에서 뉴섬 주지사의 사형수 감형 조치를 맹비난했습니다.",
    "classified": true
   },
   {
@@ -1338,8 +1359,8 @@
    ],
    "polarity": "feud",
    "confidence": 0.95,
-   "summary_en": "Trump attacks Newsom over commuting California death sentences.",
-   "summary_ko": "트럼프가 뉴섬 캘리포니아 주지사의 사형수 감형 조치를 비판했다.",
+   "summary_en": "Trump criticizes Newsom for commuting California death sentences.",
+   "summary_ko": "트럼프가 뉴섬 캘리포니아 주지사의 사형수 감형 조치를 비판했습니다.",
    "classified": true
   },
   {
@@ -1378,9 +1399,9 @@
     "trump"
    ],
    "polarity": "feud",
-   "confidence": 0.9,
-   "summary_en": "Trump attacks Newsom over death penalty commutations.",
-   "summary_ko": "트럼프가 사형 감형 문제를 두고 뉴섬을 공격했다.",
+   "confidence": 0.98,
+   "summary_en": "Trump targets longtime rival Newsom over his commutation of death row sentences.",
+   "summary_ko": "트럼프가 오랜 정적인 뉴섬의 사형수 감형 조치를 겨냥해 공격했습니다.",
    "classified": true
   },
   {
@@ -1418,9 +1439,9 @@
     "warren"
    ],
    "polarity": "ally",
-   "confidence": 0.85,
-   "summary_en": "Senators Warren and Hawley jointly question CVS Health on its proposed breakup.",
-   "summary_ko": "워렌과 홀리 상원의원이 CVS 헬스의 분할 계획에 대해 공동으로 질의했습니다.",
+   "confidence": 0.9,
+   "summary_en": "Senators Warren and Hawley jointly question CVS Health regarding its proposed corporate breakup.",
+   "summary_ko": "워렌과 홀리 상원의원이 CVS 헬스의 기업 분할 계획에 대해 공동으로 질의했습니다.",
    "classified": true
   },
   {
@@ -1439,8 +1460,8 @@
    ],
    "polarity": "ally",
    "confidence": 0.9,
-   "summary_en": "Former rivals Buttigieg and Klobuchar have become allies.",
-   "summary_ko": "한때 앙숙이었던 부티지지와 클로버샤가 동맹 관계로 발전했다.",
+   "summary_en": "Former bitter rivals Buttigieg and Klobuchar have become friends.",
+   "summary_ko": "한때 치열한 라이벌이었던 부티지지와 클로버샤가 친구 사이가 되었습니다.",
    "classified": true
   },
   {
@@ -1578,9 +1599,9 @@
     "trump"
    ],
    "polarity": "ally",
-   "confidence": 0.8,
-   "summary_en": "Jeffries signals willingness to cooperate with Trump on healthcare.",
-   "summary_ko": "제프리스가 의료 분야에서 트럼프와 협력 가능성을 시사했다.",
+   "confidence": 0.85,
+   "summary_en": "Jeffries outlines healthcare areas where Democrats can work with Trump.",
+   "summary_ko": "제프리스가 민주당이 트럼프와 협력할 수 있는 의료 분야를 제시했습니다.",
    "classified": true
   },
   {
@@ -1599,8 +1620,8 @@
    ],
    "polarity": "feud",
    "confidence": 0.85,
-   "summary_en": "Emmer dismisses Jeffries as having peaked politically.",
-   "summary_ko": "에머가 제프리스의 정치적 잠재력이 이미 다했다고 평가절하했다.",
+   "summary_en": "Emmer dismisses Jeffries as having already reached his full potential.",
+   "summary_ko": "에머가 제프리스가 이미 최대 잠재력에 도달했다고 평가절하했습니다.",
    "classified": true
   },
   {
@@ -1844,9 +1865,9 @@
     "vance"
    ],
    "polarity": "ally",
-   "confidence": 0.85,
-   "summary_en": "Vance declines to justify the Iran war but affirms his support for Trump.",
-   "summary_ko": "밴스는 이란 전쟁의 정당성은 피하면서도 트럼프 지지를 표명했다.",
+   "confidence": 0.9,
+   "summary_en": "Vance expresses support for Trump while declining to endorse the Iran war.",
+   "summary_ko": "밴스가 이란 전쟁의 가치에는 말을 아끼면서도 트럼프 지지 입장을 밝혔다.",
    "classified": true
   },
   {
@@ -2208,9 +2229,9 @@
     "trump"
    ],
    "polarity": "feud",
-   "confidence": 0.75,
-   "summary_en": "Boebert suggests her election loss was a referendum on Trump, implying he hurt her campaign.",
-   "summary_ko": "보버트는 자신의 선거 패배가 트럼프에 대한 심판이었다고 주장하며 그가 표심에 악영향을 줬다고 시사했다.",
+   "confidence": 0.8,
+   "summary_en": "Boebert blames Trump for her election loss, calling it a referendum on him.",
+   "summary_ko": "보버트가 자신의 선거 패배를 트럼프 탓으로 돌리며 그에 대한 심판이라고 주장했다.",
    "classified": true
   },
   {
@@ -2229,8 +2250,8 @@
    ],
    "polarity": "ally",
    "confidence": 0.8,
-   "summary_en": "Governor Whitmer discusses cooperating with President Trump.",
-   "summary_ko": "휘트머 주지사가 트럼프 대통령과의 협력 방안을 논의했다.",
+   "summary_en": "Governor Whitmer discusses willingness to work with President Trump.",
+   "summary_ko": "휘트머 주지사가 트럼프 대통령과의 협력 의사를 밝혔다.",
    "classified": true
   },
   {
@@ -2270,7 +2291,7 @@
    "polarity": "feud",
    "confidence": 0.9,
    "summary_en": "Slotkin endorses Van Hollen over Schumer in the Senate leadership race.",
-   "summary_ko": "슬롯킨이 상원 원내대표 경선에서 슈머 대신 반 홀렌을 지지했다.",
+   "summary_ko": "슬롯킨이 상원 원내대표 경선에서 슈머 대신 반 홀렌을 지지하며 슈머를 외면했다.",
    "classified": true
   },
   {
@@ -2289,8 +2310,8 @@
    ],
    "polarity": "feud",
    "confidence": 0.85,
-   "summary_en": "Slotkin and Kelly commemorate the video that drew Trump's blowback one year ago.",
-   "summary_ko": "슬롯킨과 켈리가 1년 전 트럼프의 강한 반발을 산 영상을 되돌아봤다.",
+   "summary_en": "Slotkin and Kelly commemorate the anniversary of the video that provoked Trump's blowback.",
+   "summary_ko": "슬롯킨과 켈리가 트럼프의 강한 반발을 초래했던 영상 1주년을 맞았다.",
    "classified": true
   },
   {
@@ -2429,8 +2450,8 @@
    ],
    "polarity": "feud",
    "confidence": 0.95,
-   "summary_en": "Senator Gallego threatens to subpoena Elon Musk over affordability issues.",
-   "summary_ko": "갤레고 상원의원이 물가 문제로 일론 머스크에게 소환장을 발부하겠다고 위협했다.",
+   "summary_en": "Senator Gallego threatens to subpoena Elon Musk in a Democratic affordability push.",
+   "summary_ko": "갤레고 상원의원이 민주당의 물가 대책 일환으로 일론 머스크에게 소환장을 발부하겠다고 위협했다.",
    "classified": true
   },
   {
@@ -2488,9 +2509,9 @@
     "trump"
    ],
    "polarity": "feud",
-   "confidence": 0.9,
-   "summary_en": "Hillary Clinton critiques Trump's approach to Putin in an op-ed.",
-   "summary_ko": "힐러리 클린턴이 기고문에서 트럼프의 푸틴 대응을 비판했습니다.",
+   "confidence": 0.85,
+   "summary_en": "Clinton criticizes Trump's approach to Putin in a New York Times op-ed.",
+   "summary_ko": "클린턴이 뉴욕타임스 기고문에서 트럼프의 푸틴 대응을 비판했다.",
    "classified": true
   },
   {
@@ -2590,8 +2611,8 @@
    ],
    "polarity": "ally",
    "confidence": 0.9,
-   "summary_en": "Trump supports Elon Musk amid tensions within the MAGA movement.",
-   "summary_ko": "트럼프가 MAGA 내부 갈등 속 일론 머스크를 지지했습니다.",
+   "summary_en": "Trump publicly supports Musk amid the latest MAGA movement split.",
+   "summary_ko": "트럼프가 MAGA 운동 분열 상황에서 머스크를 공개 지지했다.",
    "classified": true
   },
   {
@@ -2730,9 +2751,9 @@
     "vance"
    ],
    "polarity": "feud",
-   "confidence": 0.95,
-   "summary_en": "Trump is frustrated with Vance over his critique of potential Iran war.",
-   "summary_ko": "트럼프가 이란 전쟁 비판을 두고 밴스에게 좌절감을 표출했다.",
+   "confidence": 0.9,
+   "summary_en": "Trump becomes frustrated with Vance over his critique of potential Iran war policy.",
+   "summary_ko": "트럼프가 이란 전쟁 정책을 비판한 밴스에게 좌절감을 느끼고 있다.",
    "classified": true
   },
   {
@@ -2831,8 +2852,8 @@
    ],
    "polarity": "feud",
    "confidence": 0.95,
-   "summary_en": "Senator Bill Cassidy blocks a Trump nominee to lead a science agency.",
-   "summary_ko": "빌 캐시디 상원의원이 트럼프의 과학기관 수장 지명자를 차단했다.",
+   "summary_en": "Senator Cassidy blocks Trump's nominee to lead a science agency.",
+   "summary_ko": "캐시디 상원의원이 트럼프의 과학기관 수장 지명자를 차단했다.",
    "classified": true
   },
   {
@@ -2850,9 +2871,9 @@
     "vance"
    ],
    "polarity": "feud",
-   "confidence": 0.95,
-   "summary_en": "Rand Paul criticizes Vance and ICE as he positions for a 2028 run.",
-   "summary_ko": "랜드 폴이 2028년 대선 행보를 위해 밴스와 ICE를 비판했다.",
+   "confidence": 0.9,
+   "summary_en": "Rand Paul attacks Vance and the GOP as tone-deaf while eyeing 2028.",
+   "summary_ko": "랜드 폴이 밴스와 '귀 막은' 공화당을 비판하며 2028년 행보를 시사했다.",
    "classified": true
   },
   {
@@ -2931,8 +2952,8 @@
    ],
    "polarity": "feud",
    "confidence": 0.8,
-   "summary_en": "Ruben Gallego pressures Schumer to embrace new leadership ideas.",
-   "summary_ko": "루벤 갈레고가 슈머에게 새로운 리더십 수용을 압박했습니다.",
+   "summary_en": "Gallego challenges Schumer, saying he must address fresh and new ideas.",
+   "summary_ko": "갈레고가 슈머에게 '신선하고 새로운 아이디어'에 직면해야 한다고 도전했다.",
    "classified": true
   },
   {
@@ -2990,9 +3011,9 @@
     "trump"
    ],
    "polarity": "feud",
-   "confidence": 0.8,
-   "summary_en": "Elon Musk distances himself from MAGA despite funding Trump and allies.",
-   "summary_ko": "일론 머스크가 트럼프 측에 거액을 지원했음에도 'MAGA가 아니다'라고 선을 그었다.",
+   "confidence": 0.85,
+   "summary_en": "Elon Musk declares he is 'not MAGA' despite spending millions supporting Trump and allies.",
+   "summary_ko": "일론 머스크가 트럼프와 동맹에 수백만 달러를 썼음에도 '나는 MAGA가 아니다'라고 선언했다.",
    "classified": true
   },
   {
@@ -3010,9 +3031,9 @@
     "trump"
    ],
    "polarity": "feud",
-   "confidence": 0.95,
-   "summary_en": "Pence criticizes the Trump administration as an era of self-dealing and corruption.",
-   "summary_ko": "펜스가 트럼프 행정부를 '사익 추구와 부패의 시대'라고 비판했다.",
+   "confidence": 0.9,
+   "summary_en": "Pence criticizes Trump administration as an 'era of self-dealing and corruption' rejected by Americans.",
+   "summary_ko": "펜스가 트럼프 행정부를 미국인들이 거부한 '자기 거래와 부패의 시대'라고 비판했다.",
    "classified": true
   },
   {
@@ -3250,9 +3271,9 @@
     "hawley"
    ],
    "polarity": "ally",
-   "confidence": 0.95,
-   "summary_en": "Hawley and Durbin jointly introduce a bill on Roblox safety.",
-   "summary_ko": "조시 홀리와 딕 더빈이 로블록스 안전 관련 법안을 공동 발의했다.",
+   "confidence": 0.9,
+   "summary_en": "Hawley and Durbin jointly introduce legislation ahead of first congressional hearing on Roblox safety.",
+   "summary_ko": "홀리와 더빈이 로블록스 안전 관련 첫 의회 청문회를 앞두고 공동 법안을 발의했다.",
    "classified": true
   },
   {
@@ -3270,9 +3291,9 @@
     "romney"
    ],
    "polarity": "ally",
-   "confidence": 0.85,
-   "summary_en": "Biden's memoir reveals he received advice from Romney during his presidency.",
-   "summary_ko": "바이든 회고록에 따르면 바이든이 재임 중 롬니로부터 조언을 구했다.",
+   "confidence": 0.8,
+   "summary_en": "Biden received advice from Romney according to his memoir takeaways.",
+   "summary_ko": "바이든이 회고록 핵심 내용에 따르면 롬니로부터 조언을 받았다.",
    "classified": true
   },
   {
@@ -3290,9 +3311,9 @@
     "romney"
    ],
    "polarity": "ally",
-   "confidence": 0.85,
-   "summary_en": "Biden's memoir highlights Romney's advice as a key takeaway among debate and dropout decisions.",
-   "summary_ko": "바이든 회고록 5대 요점 중 하나로 롬니의 조언이 토론, 사퇴 결정과 함께 꼽혔다.",
+   "confidence": 0.8,
+   "summary_en": "Biden's memoir reveals he received advice from Romney on debate and dropping out decisions.",
+   "summary_ko": "바이든 회고록에 따르면 그가 토론과 사퇴 결정 관련해 롬니의 조언을 받았다.",
    "classified": true
   },
   {
@@ -3331,8 +3352,8 @@
    ],
    "polarity": "ally",
    "confidence": 0.95,
-   "summary_en": "Vance emphasizes complete alignment with Trump on Iran policy.",
-   "summary_ko": "밴스가 이란 전쟁 문제에서 트럼프와 '일치'한다고 강조했다.",
+   "summary_en": "Vance emphasizes complete alignment with Trump on Iran war policy.",
+   "summary_ko": "밴스가 이란 전쟁 정책에서 트럼프와 '일광도 없다'며 완전한 일치를 강조했습니다.",
    "classified": true
   },
   {
@@ -3452,8 +3473,8 @@
    ],
    "polarity": "feud",
    "confidence": 0.95,
-   "summary_en": "Buttigieg fires back at Trump after being blamed for the FAA ground stop.",
-   "summary_ko": "버티지지가 FAA 항공기 운항 중단 책임을 자신에게 돌린 트럼프에 반박했다.",
+   "summary_en": "Buttigieg fires back at Trump over blame for the FAA ground stop.",
+   "summary_ko": "부티지지가 FAA 운항 중단 책임 공방에서 트럼프에게 반박했다.",
    "classified": true
   },
   {
@@ -3528,13 +3549,13 @@
     "buttigieg"
    ],
    "pair": [
-    "biden",
+    "buttigieg",
     "trump"
    ],
    "polarity": "feud",
    "confidence": 0.95,
-   "summary_en": "Trump blames Biden and Buttigieg for the FAA ground stop.",
-   "summary_ko": "트럼프가 FAA 운항 중단의 책임을 바이든과 부티지지에게 돌렸다.",
+   "summary_en": "Trump blames Buttigieg and Biden for the FAA ground stop.",
+   "summary_ko": "트럼프가 FAA 운항 중단을 부티지지와 바이든 탓으로 돌렸다.",
    "classified": true
   },
   {
@@ -3552,9 +3573,9 @@
     "warren"
    ],
    "polarity": "feud",
-   "confidence": 0.9,
+   "confidence": 0.95,
    "summary_en": "A U.S. attorney warns Warren not to investigate Trump associates.",
-   "summary_ko": "미 검찰이 워렌 상원의원의 트럼프 측근 수사를 경고했다.",
+   "summary_ko": "미 검찰이 워런 상원의원의 트럼프 측근 수사를 경고했다.",
    "classified": true
   },
   {
@@ -3718,26 +3739,6 @@
    "classified": true
   },
   {
-   "id": "sig-9bea8c47",
-   "date": "2026-11-16",
-   "source": "Politico",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZk1heUZ2WVJtMk03NUM4MUJ3TWRtOEE5cHpoSENJSFNqaGN6SmJnc1BDbzZJeC00QWtrbm1nUWx6anlNdHUyRUFtQXdfdnFCSm5UMkFtZTBLcTBjQUNsZGIzRTZjczNyTGYxdzUwZ1V3S3pwdnl0R0E1aGdVbWhGeDZuQzJXMmw3RE9VS1BIQU50SzNvZzNaMXdKWXo2MzdUdm5IQkRIT1BrOVZsOWxyWGlXUjZkMFI2RmZZV1k0WWt5UkZiQXpVcHJkeFEzaWZz?oc=5",
-   "title": "Article | DeSantis administration asks for resignations ahead of Donalds inauguration - POLITICO Pro",
-   "people": [
-    "donalds",
-    "desantis"
-   ],
-   "pair": [
-    "desantis",
-    "donalds"
-   ],
-   "polarity": "feud",
-   "confidence": 0.85,
-   "summary_en": "DeSantis administration seeks resignations before Donalds takes office.",
-   "summary_ko": "드산티스 행정부가 도널즈 취임 전 사퇴를 요구하고 있다.",
-   "classified": true
-  },
-  {
    "id": "sig-578d1508",
    "date": "2026-11-15",
    "source": "The Hill",
@@ -3792,9 +3793,9 @@
     "vance"
    ],
    "polarity": "feud",
-   "confidence": 0.9,
-   "summary_en": "Pence says Vance was wrong to blame Iran war for GOP midterm losses.",
-   "summary_ko": "펜스가 밴스의 이란 전쟁 발언이 틀렸다고 비판했다.",
+   "confidence": 0.95,
+   "summary_en": "Pence directly disputes Vance's claim linking Iran war to Republican midterm defeats.",
+   "summary_ko": "펜스가 밴스의 이란 전쟁이 공화당 중간선거 패배 원인이라는 주장을 '틀렸다'고 반박했습니다.",
    "classified": true
   },
   {
@@ -3813,8 +3814,8 @@
    ],
    "polarity": "feud",
    "confidence": 0.95,
-   "summary_en": "Pence accuses the Trump administration of having an 'air of corruption'.",
-   "summary_ko": "펜스가 트럼프 행정부에 '부패의 기운'이 있다고 비난했다.",
+   "summary_en": "Pence accuses the Trump administration of having an 'air of corruption.'",
+   "summary_ko": "펜스가 트럼프 행정부에 '부패의 기운'이 있다고 비난했습니다.",
    "classified": true
   },
   {
@@ -3833,8 +3834,8 @@
    ],
    "polarity": "feud",
    "confidence": 0.95,
-   "summary_en": "Trump blames Biden for FAA problems in first comments on ground stop.",
-   "summary_ko": "트럼프가 FAA 문제의 책임을 바이든에게 돌리며 첫 입장을 밝혔다.",
+   "summary_en": "Trump blames Biden for FAA problems in first comments on nationwide ground stop.",
+   "summary_ko": "트럼프가 전국 항공기 운항 중단 사태와 관련해 첫 발언에서 바이든을 비난했다.",
    "classified": true
   },
   {
@@ -3893,8 +3894,8 @@
    ],
    "polarity": "feud",
    "confidence": 0.95,
-   "summary_en": "Senator Cassidy slams RFK Jr. for a 'series of failures' as Health Secretary.",
-   "summary_ko": "캐시디 상원의원이 RFK 주니어를 '연이은 실패'라며 강하게 비판했다.",
+   "summary_en": "Sen. Bill Cassidy criticizes RFK Jr. for a 'series of failures' as Health Secretary.",
+   "summary_ko": "빌 캐시디 상원의원이 보건복지부 장관 RFK 주니어의 '잇단 실패'를 강하게 비판했다.",
    "classified": true
   },
   {
@@ -3973,8 +3974,8 @@
    ],
    "polarity": "feud",
    "confidence": 0.95,
-   "summary_en": "Trump blames Biden for the nationwide airline ground stop.",
-   "summary_ko": "트럼프가 전국 항공기 운항 중단 사태의 책임을 바이든에게 돌렸다.",
+   "summary_en": "Trump directly blames Biden for the nationwide airline ground stop.",
+   "summary_ko": "트럼프가 전국 항공기 운항 중단 사태의 책임을 바이든에게 돌렸습니다.",
    "classified": true
   },
   {
