@@ -117,9 +117,9 @@
     "trump"
    ],
    "polarity": "ally",
-   "confidence": 0.85,
-   "summary_en": "Trump appoints RFK Jr. ally Dr. Sara Brenner as acting FDA commissioner.",
-   "summary_ko": "트럼프 행정부가 RFK 주니어의 측근인 사라 브레너 박사를 임시 FDA 국장으로 임명했다.",
+   "confidence": 0.8,
+   "summary_en": "Trump administration appoints RFK Jr. ally Dr. Sara Brenner as temporary FDA head.",
+   "summary_ko": "트럼프 행정부가 RFK 주니어 측근 사라 브레너 박사를 임시 FDA 국장에 임명했다.",
    "classified": true
   },
   {
@@ -177,9 +177,9 @@
     "trump"
    ],
    "polarity": "ally",
-   "confidence": 0.8,
-   "summary_en": "Haley states the GOP cannot go back to the days before Trump.",
-   "summary_ko": "헤일리가 공화당은 트럼프 이전 시절로 회귀할 수 없다고 말했다.",
+   "confidence": 0.75,
+   "summary_en": "Nikki Haley says Republicans cannot go back to the days before Trump, endorsing his influence.",
+   "summary_ko": "니키 헤일리가 공화당은 트럼프 이전으로 회귀할 수 없다고 강조하며 동맹을 과시했다.",
    "classified": true
   },
   {
@@ -238,8 +238,8 @@
    ],
    "polarity": "feud",
    "confidence": 0.75,
-   "summary_en": "Boebert's comments reveal fractures within Trump's political movement.",
-   "summary_ko": "보버트의 발언이 트럼프 정치 운동 내부의 균열을 드러냈다.",
+   "summary_en": "Boebert's exclusive reporting reveals internal divisions within Trump's political movement.",
+   "summary_ko": "보버트의 단독 보도가 트럼프 진영 내 균열을 폭로했다.",
    "classified": true
   },
   {
@@ -979,7 +979,7 @@
    "polarity": "ally",
    "confidence": 0.9,
    "summary_en": "Trump asked Vance to help persuade Nvidia to bring back Jensen Huang.",
-   "summary_ko": "트럼프가 밴스에게 엔비디아의 젠슨 황 복귀를 설득해달라고 요청했다.",
+   "summary_ko": "트럼프가 밴스에게 엔비디아의 젠슨 황 복귀 설득을 요청했습니다.",
    "classified": true
   },
   {
@@ -1038,8 +1038,8 @@
    ],
    "polarity": "feud",
    "confidence": 0.95,
-   "summary_en": "Trump trains fire on Newsom over death row commutations.",
-   "summary_ko": "트럼프가 사형수 감형 문제를 두고 뉴섬에게 집중 포화를 퍼부었다.",
+   "summary_en": "Trump intensifies attacks on Newsom regarding death row commutations.",
+   "summary_ko": "트럼프가 뉴섬의 사형수 감형에 대한 공세를 강화했다.",
    "classified": true
   },
   {
@@ -1078,8 +1078,8 @@
    ],
    "polarity": "feud",
    "confidence": 0.95,
-   "summary_en": "Trump bashes Newsom over death row commutations using the DOJ as a backdrop.",
-   "summary_ko": "트럼프가 법무부를 배경으로 뉴섬의 사형수 감형을 맹비난했다.",
+   "summary_en": "Trump uses the DOJ as a backdrop to criticize Newsom's death row commutations.",
+   "summary_ko": "트럼프가 법무부를 배경으로 뉴섬의 사형수 감형을 비난했다.",
    "classified": true
   },
   {
@@ -1279,8 +1279,8 @@
    ],
    "polarity": "feud",
    "confidence": 0.95,
-   "summary_en": "Governor Moore rips Trump's Nvidia actions as troubling and problematic.",
-   "summary_ko": "무어 주지사가 트럼프의 엔비디아 조치를 우려스럽고 문제적이라고 강하게 비판했다.",
+   "summary_en": "Governor Moore strongly criticizes Trump's actions regarding Nvidia.",
+   "summary_ko": "무어 주지사가 트럼프의 엔비디아 관련 조치를 강하게 비판했다.",
    "classified": true
   },
   {
@@ -1320,7 +1320,7 @@
    "polarity": "feud",
    "confidence": 0.95,
    "summary_en": "Trump criticizes Newsom for commuting California death sentences.",
-   "summary_ko": "트럼프가 캘리포니아 사형수 감형 조치를 두고 뉴섬 주지사를 비판했다.",
+   "summary_ko": "트럼프가 뉴섬 캘리포니아 주지사의 사형수 감형을 비판했습니다.",
    "classified": true
   },
   {
@@ -1360,8 +1360,8 @@
    ],
    "polarity": "feud",
    "confidence": 0.95,
-   "summary_en": "Trump attacks Newsom over death penalty commutations, calling him a longtime foil.",
-   "summary_ko": "트럼프가 뉴섬 주지사의 사형수 감형 조치를 공격하며 오랜 정적이라고 비난했다.",
+   "summary_en": "Trump attacks Newsom over death row commutations, calling him a longtime foil.",
+   "summary_ko": "트럼프가 사형수 감형 문제를 두고 뉴섬을 공격하며 오랜 정적이라고 지칭했다.",
    "classified": true
   },
   {
@@ -1385,26 +1385,6 @@
    "classified": true
   },
   {
-   "id": "sig-6f5f7c1d",
-   "date": "2026-11-23",
-   "source": "The Hill",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lUmJlUk44VUJ0cDdNSFY1dGRWSkU1VndtX3pYekpLQlNwdHI1eHNTM1ctZlJrUXplVTlVN2tIbkVhUjZZM0lKdWxkMHEtVERPMV91U0VjaXBIS0F4cGlUYUdWUUE2TV9GSUZael9OSWdkc2ZRSm5QYTZ30gF_QVVfeXFMTzlGaVR0OURlV1pleVZyRFpjNUc5MTI5bjctekR4akFlOWk4RTlDTkF4NGc0VXpJa1FuT1A5c2tGRTRQSjZIOUtGb2N2V1ZiSUs2Y0ozX0RTU2RHRmswSGRsc1JmWWttOFNZOFJGb2IzYlhHNng3NzZmWWNnM3ZlQQ?oc=5",
-   "title": "Warren, Hawley question CVS Health on proposed breakup - The Hill",
-   "people": [
-    "hawley",
-    "warren"
-   ],
-   "pair": [
-    "hawley",
-    "warren"
-   ],
-   "polarity": "ally",
-   "confidence": 0.9,
-   "summary_en": "Senators Warren and Hawley jointly question CVS Health on its proposed breakup.",
-   "summary_ko": "워런과 홀리 상원의원이 CVS 헬스의 분할 계획에 대해 공동으로 질의했다.",
-   "classified": true
-  },
-  {
    "id": "sig-543c9510",
    "date": "2026-11-22",
    "source": "Axios",
@@ -1421,7 +1401,7 @@
    "polarity": "ally",
    "confidence": 0.9,
    "summary_en": "Former bitter rivals Buttigieg and Klobuchar have become friends.",
-   "summary_ko": "한때 치열한 라이벌이었던 부티지지와 클로버샤가 친구 사이로 발전했다.",
+   "summary_ko": "한때 앙숙이었던 부티지지와 클로버샤가 친구 사이가 되었습니다.",
    "classified": true
   },
   {
@@ -1561,7 +1541,7 @@
    "polarity": "ally",
    "confidence": 0.85,
    "summary_en": "Jeffries outlines healthcare areas where Democrats can work with Trump.",
-   "summary_ko": "제프리스가 민주당이 트럼프와 협력할 수 있는 의료 분야를 제시했다.",
+   "summary_ko": "제프리스가 민주당이 트럼프와 협력할 수 있는 의료 분야를 제시했습니다.",
    "classified": true
   },
   {
@@ -1579,9 +1559,9 @@
     "jeffries"
    ],
    "polarity": "feud",
-   "confidence": 0.85,
-   "summary_en": "Tom Emmer dismisses Hakeem Jeffries as having peaked politically.",
-   "summary_ko": "톰 에머가 하킴 제프리스의 정치적 잠재력이 이미 한계에 다다랐다고 비판했습니다.",
+   "confidence": 0.9,
+   "summary_en": "Emmer dismisses Jeffries as having already reached his full potential.",
+   "summary_ko": "에머가 제프리스가 이미 최대치에 도달했다고 평가절하했습니다.",
    "classified": true
   },
   {
@@ -1946,8 +1926,8 @@
    ],
    "polarity": "feud",
    "confidence": 0.85,
-   "summary_en": "Trump's intel chief threatens to withhold SpaceX funding over Ukraine Starshield issues.",
-   "summary_ko": "트럼프 정보국장이 우크라이나 스타실드 문제로 스페이스X 자금 지원을 중단하겠다고 경고했다.",
+   "summary_en": "Trump's intel chief warns of no funding for Musk's SpaceX over Ukraine Starshield issues.",
+   "summary_ko": "트럼프 정보국장이 우크라이나 스타실드 문제로 머스크의 스페이스X 자금 지원을 경고합니다.",
    "classified": true
   },
   {
@@ -2189,9 +2169,9 @@
     "whitmer"
    ],
    "polarity": "ally",
-   "confidence": 0.8,
-   "summary_en": "Gretchen Whitmer discusses cooperation with President Trump.",
-   "summary_ko": "그레첸 휘트머 미시간 주지사가 트럼프 대통령과의 협력 방안을 논의했습니다.",
+   "confidence": 0.85,
+   "summary_en": "Governor Whitmer discusses working with President Trump.",
+   "summary_ko": "휘트머 미시간 주지사가 트럼프 대통령과의 협력 방안을 논의합니다.",
    "classified": true
   },
   {
@@ -2210,8 +2190,8 @@
    ],
    "polarity": "feud",
    "confidence": 0.75,
-   "summary_en": "Lauren Boebert suggests her election loss reflects negatively on President Trump.",
-   "summary_ko": "로렌 보버트가 자신의 선거 패배가 트럼프 대통령에 대한 심판일 수 있다고 주장했습니다.",
+   "summary_en": "Boebert suggests her election loss could be a referendum on President Trump.",
+   "summary_ko": "보버트가 자신의 선거 패배가 트럼프 대통령에 대한 심판일 수 있다고 주장합니다.",
    "classified": true
   },
   {
@@ -2451,7 +2431,7 @@
    "polarity": "feud",
    "confidence": 0.95,
    "summary_en": "Hillary Clinton accuses Trump of aiding and abetting a humanitarian crisis in Ukraine.",
-   "summary_ko": "힐러리 클린턴이 트럼프가 우크라이나 인도적 위기를 방조했다고 비난했다.",
+   "summary_ko": "힐러리 클린턴이 트럼프가 우크라이나 인도주의 위기를 방조한다고 비난했다.",
    "classified": true
   },
   {
@@ -2471,7 +2451,7 @@
    "polarity": "feud",
    "confidence": 0.9,
    "summary_en": "Hillary Clinton critiques Trump's approach to Putin in an op-ed.",
-   "summary_ko": "힐러리 클린턴이 칼럼에서 트럼프의 푸틴 대응을 비판했다.",
+   "summary_ko": "힐러리 클린턴이 기고문에서 트럼프의 푸틴 대응을 비판했다.",
    "classified": true
   },
   {
@@ -2570,9 +2550,9 @@
     "trump"
    ],
    "polarity": "ally",
-   "confidence": 0.9,
-   "summary_en": "Trump supports Elon Musk amid a reported MAGA movement split involving Musk.",
-   "summary_ko": "트럼프가 MAGA 진영 내 분열 상황에서 일론 머스크를 지지하고 나섰습니다.",
+   "confidence": 0.95,
+   "summary_en": "Trump backs Elon Musk amid a MAGA movement split.",
+   "summary_ko": "트럼프가 마가 운동 분열 속에서 일론 머스크를 지지했다.",
    "classified": true
   },
   {
