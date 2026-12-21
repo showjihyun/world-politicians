@@ -1,6 +1,26 @@
 {
  "signals": [
   {
+   "id": "sig-e2a8b609",
+   "date": "2026-12-19",
+   "source": "The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaUo3Tmc4X0xWVGY2ZGRtOXNsM1pCeFRqUjhfeVM0UzhCa3k2NmZwMmpOUTR1aXVWbHNzOUJLS201YmJ4cnZCTGwtQV83Sy0weHZmTE1ZSEFmRncyV3RCMXJ3MWtiNTF3LVBFRVVMZXREMFpFQ2NLUzdjZEkzR3N3dmtPTXo2Wk5KWmRHY0RIN25INnNBVmJVMGluWGp4aXpqT0Z3YlRRMEVBeUhtd2o4WVBZRzc?oc=5",
+   "title": "Opinion | Wes Moore and Josh Shapiro part ways over helping students - The Washington Post",
+   "people": [
+    "shapiro",
+    "moore-wes"
+   ],
+   "pair": [
+    "moore-wes",
+    "shapiro"
+   ],
+   "polarity": "feud",
+   "confidence": 0.85,
+   "summary_en": "Wes Moore and Josh Shapiro disagree over policies helping students.",
+   "summary_ko": "웨스 무어와 조시 샤피로가 학생 지원 정책을 두고 이견을 보이고 있다.",
+   "classified": true
+  },
+  {
    "id": "sig-5a8bdf2b",
    "date": "2026-12-18",
    "source": "The Hill",
@@ -96,8 +116,8 @@
    ],
    "polarity": "feud",
    "confidence": 0.95,
-   "summary_en": "Schiff and Cruz engage in partisan clash over WNBA championship resolution.",
-   "summary_ko": "슈프와 크루즈가 WNBA 챔피언십 결의안을 놓고 당파적 충돌을 벌였습니다.",
+   "summary_en": "Ted Cruz and Adam Schiff clash over a resolution honoring the WNBA champions.",
+   "summary_ko": "테드 크루즈와 애덤 시프가 WNBA 챔피언 결의안을 두고 충돌했다.",
    "classified": true
   },
   {
@@ -138,6 +158,106 @@
    "confidence": 0.95,
    "summary_en": "Tulsi Gabbard publicly breaks with Trump over his veto of the Epstein files release bill.",
    "summary_ko": "툴시 개버드가 트럼프의 엡스타인 파일 공개 법안 거부권 행사에 공개적으로 결별을 선언했다.",
+   "classified": true
+  },
+  {
+   "id": "sig-3b75ee31",
+   "date": "2026-12-18",
+   "source": "ABC News",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9hNVhobDdIUlNhX1ZidWUtS05JbEcxdTBXa1hXa3ZfM2cwbXpILTkwREtmcll3WnRkSk1vSEdpN1k1UkpWN2ZUNzdaTDA?oc=5",
+   "title": "Why did Sen. Tommy Tuberville vote against overriding Trump's Epstein bill veto? - ABC News - Breaking News, Latest News and Videos",
+   "people": [
+    "trump",
+    "tuberville"
+   ],
+   "pair": [
+    "trump",
+    "tuberville"
+   ],
+   "polarity": "feud",
+   "confidence": 0.8,
+   "summary_en": "Senator Tommy Tuberville votes against overriding Trump's veto of the Epstein bill.",
+   "summary_ko": "토미 터버빌 상원의원이 트럼프의 엡스타인 법안 거부권 행사에 대한 재의결에 반대표를 던졌다.",
+   "classified": true
+  },
+  {
+   "id": "sig-c78c5871",
+   "date": "2026-12-18",
+   "source": "The Hill",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTVZVZ1U0dnZmakVNaXNRVjBZTnd3SDdsSXdEUFhpdTFTR2ZHc0RFNmhodEFNVGxuMlhYalowSmNxbjRLZ0JpN2RBR1lCUU1sNW9TXzk5SWxmM05qMWdmWWg5ZGpyeWJaS0pvbFlteEMwMTJjY0MyMF8zaVJpdmpDYlBsc21DUdIBiwFBVV95cUxONWt0TndyNTFtWmxPNzZHdy1lMWFPX2VZMDlWQTRLVE44S1RuMjJFUmRRQnpILTJFM2d6UHlTNWhJMlluNENqNnVJUEpSeUdsTllyX05EMFhrWDUwdlFURmh3Zjk5WldPVTl2NzdidXJTNXFTeEdYbkJfbDluYVd6bmdjRGxqU1prNjFj?oc=5",
+   "title": "GOP senator says he has votes to defeat Trump nominee who criticized McConnell over Jan. 6 - The Hill",
+   "people": [
+    "trump",
+    "mcconnell"
+   ],
+   "pair": [
+    "mcconnell",
+    "trump"
+   ],
+   "polarity": "feud",
+   "confidence": 0.85,
+   "summary_en": "A Trump nominee who criticized McConnell over Jan. 6 faces defeat in the Senate.",
+   "summary_ko": "1월 6일 사태 관련 매코넬을 비판한 트럼프 지명자가 상원에서 낙마 위기에 처했다.",
+   "classified": true
+  },
+  {
+   "id": "sig-8c97b1d7",
+   "date": "2026-12-18",
+   "source": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOamhlQU9nczVSUzQwRGVGXzBsc3pmZkJNVkVCSG5WRWlHMlJuZlhhaGxnLWRFVG16SUdCaHp0dzBfbnQ2WEZiVk5aQ2NrMTZGQTM1NXRaemR2VUJKclMxdWJ1bkhhSGZqNXBwMjB6RkhMbW41UFJGdHRpdzU3QTB3RnlCV1c1R1laekpPdE51SlNLcDM4Zld1aUpiekVLSndIUV9YOVRyNzZLeU80SXVmWnlyMHVqckg2Y0E?oc=5",
+   "title": "Ted Cruz blocks Senate resolution honoring Golden State Valkyries over diversity language - CBS News",
+   "people": [
+    "golden-jared",
+    "cruz"
+   ],
+   "pair": [
+    "cruz",
+    "golden-jared"
+   ],
+   "polarity": "feud",
+   "confidence": 0.9,
+   "summary_en": "Ted Cruz blocks a Senate resolution honoring the Golden State Valkyries over diversity language.",
+   "summary_ko": "테드 크루즈가 다양성 문구를 이유로 골든스테이트 발키리 표창 결의안을 차단했다.",
+   "classified": true
+  },
+  {
+   "id": "sig-32ee263b",
+   "date": "2026-12-18",
+   "source": "NPR",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSlpKTUlhcWppcGJzTG0yS2FqUkUzaVl6OUxQaEtnWHZVenJvb0FNSGdndU5MVmVpTGhGdlNocm9XN0RKb3Mwd0VRRVBicERDcTFmV056LTNBWHUzX3FYWHVld21pemQxRHpMeWpIRUd6RE8tbnhPaDJ2QjJPNG1WaXdvYmNZNWs0X2xGb3ozWmo5NjQtNjRJZnJKcDNLWW93UHY4UEQtMGt1S3dIWmJidTh4TTVld1IwazFtdw?oc=5",
+   "title": "Former Republican congressman Adam Kinzinger on Trump and the future of the party - NPR Illinois",
+   "people": [
+    "trump",
+    "kinzinger"
+   ],
+   "pair": [
+    "kinzinger",
+    "trump"
+   ],
+   "polarity": "feud",
+   "confidence": 0.8,
+   "summary_en": "Former Rep. Adam Kinzinger discusses Trump and the future of the Republican Party.",
+   "summary_ko": "전 하원의원 애덤 킨징어가 트럼프와 공화당의 미래에 대해 논한다.",
+   "classified": true
+  },
+  {
+   "id": "sig-120517e6",
+   "date": "2026-12-18",
+   "source": "CNN",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZUMzNTZ4V1dKRFVDN2d1MWl4alNYRjFDOG9IVEUtWDVoZ3JhSDRBbHNIanVwb202RmhhaG5NTmxIUFZrVnl6M0M1WjFvdXhEWDVBMWRhT3A3VGd0MTUtdlcxc0JQOEd4bTVVcEVTWWVXTFhMZTA1NW16bEZhdV9ZTnlMdmdwV2NjMFBr?oc=5",
+   "title": "Trump’s Gaza team employed a new talking point in the Oval Office: Hillary Clinton - CNN",
+   "people": [
+    "trump",
+    "hillary"
+   ],
+   "pair": [
+    "hillary",
+    "trump"
+   ],
+   "polarity": "feud",
+   "confidence": 0.75,
+   "summary_en": "Trump's team uses Hillary Clinton as a talking point regarding Gaza policy.",
+   "summary_ko": "트럼프 팀이 가자 정책 관련 새로운 화법으로 힐러리 클린턴을 거론했다.",
    "classified": true
   },
   {
@@ -678,26 +798,6 @@
    "confidence": 0.9,
    "summary_en": "Pennsylvania Governor Josh Shapiro joins Trump's scholarship initiative for the state.",
    "summary_ko": "조시 샤피로 펜실베이니아 주지사가 트럼프의 장학금 계획에 주를 참여시켰습니다.",
-   "classified": true
-  },
-  {
-   "id": "sig-8f1a6ff",
-   "date": "2026-12-16",
-   "source": "The Washington Post",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMlA3aG5VRFVFUUo3RWM1dS1RU0hMRGhyUWl5QUhYQmVUTWVyYTc4aElRRkV3LS0xVndSU2xhMXZGYmRzSFlnQmt6VmJxUkZoSHpkd3J6amtMbHQ4dW0wamwtZFowN0RtSUppZF9pX3FZZ0c5TXo4Szg1anhlWU1CSzJ4bDExX3ZQQmVFcEVVMFJqZGh1WHdadldiNG03WHA3UHgyVjdtMFNjcGQ2WlE?oc=5",
-   "title": "Pennsylvania Gov. Shapiro opts state into Trump’s scholarship plan - The Washington Post",
-   "people": [
-    "trump",
-    "shapiro"
-   ],
-   "pair": [
-    "shapiro",
-    "trump"
-   ],
-   "polarity": "ally",
-   "confidence": 0.9,
-   "summary_en": "Shapiro enrolls Pennsylvania in Trump's scholarship program.",
-   "summary_ko": "샤피로 펜실베이니아 주지사가 트럼프의 장학금 계획에 주를 참여시켰다.",
    "classified": true
   },
   {
@@ -3199,6 +3299,26 @@
    "classified": true
   },
   {
+   "id": "sig-6f5f7c1d",
+   "date": "2026-11-23",
+   "source": "The Hill",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lUmJlUk44VUJ0cDdNSFY1dGRWSkU1VndtX3pYekpLQlNwdHI1eHNTM1ctZlJrUXplVTlVN2tIbkVhUjZZM0lKdWxkMHEtVERPMV91U0VjaXBIS0F4cGlUYUdWUUE2TV9GSUZael9OSWdkc2ZRSm5QYTZ30gF_QVVfeXFMTzlGaVR0OURlV1pleVZyRFpjNUc5MTI5bjctekR4akFlOWk4RTlDTkF4NGc0VXpJa1FuT1A5c2tGRTRQSjZIOUtGb2N2V1ZiSUs2Y0ozX0RTU2RHRmswSGRsc1JmWWttOFNZOFJGb2IzYlhHNng3NzZmWWNnM3ZlQQ?oc=5",
+   "title": "Warren, Hawley question CVS Health on proposed breakup - The Hill",
+   "people": [
+    "hawley",
+    "warren"
+   ],
+   "pair": [
+    "hawley",
+    "warren"
+   ],
+   "polarity": "ally",
+   "confidence": 0.8,
+   "summary_en": "Warren and Hawley jointly question CVS Health about its proposed breakup.",
+   "summary_ko": "워렌과 홀리가 CVS 헬스의 분할 계획에 대해 공동으로 질의했습니다.",
+   "classified": true
+  },
+  {
    "id": "sig-543c9510",
    "date": "2026-11-22",
    "source": "Axios",
@@ -4966,26 +5086,6 @@
    "classified": true
   },
   {
-   "id": "sig-1c4ba2f2",
-   "date": "2026-10-26",
-   "source": "The Hill",
-   "url": "https://thehill.com/homenews/senate/6171768-mitch-mcconnell-donald-trump-russia-ukraine/",
-   "title": "McConnell: Latest Trump bid to end Russia-Ukraine war ‘certain to fail’",
-   "people": [
-    "trump",
-    "mcconnell"
-   ],
-   "pair": [
-    "mcconnell",
-    "trump"
-   ],
-   "polarity": "feud",
-   "confidence": 0.95,
-   "summary_en": "McConnell says Trump's latest push to end the Russia-Ukraine war is certain to fail.",
-   "summary_ko": "매코널이 트럼프의 러시아-우크라이나 전쟁 종식 최신 시도가 '확실히 실패할 것'이라고 비판했다.",
-   "classified": true
-  },
-  {
    "id": "sig-d9cd179c",
    "date": "2026-10-22",
    "source": "Fox News",
@@ -5387,26 +5487,6 @@
    "classified": true
   },
   {
-   "id": "sig-c3beaa75",
-   "date": "2026-10-06",
-   "source": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc3FRdmo4LU9ZVHlYNXE4SFpNbXpxdFktaG9aRUVhVWFfQ1hXMkNxMnZtOXR0cTUtU2tzLUtCWHBFeldPeWdPUlRmWUgwNnB0TXJleDZXNVhFNUNCZTRFVUZZdl80TGUtMHNMUzVkcjk1R2hKaXJKa016c2l3RXVyemZKRlVocl9LeDdCS1JBNW8xZnBJcl9teFZ0QQ?oc=5",
-   "title": "How a Maryland Shipyard Turned Into a Squabble Between Trump and Wes Moore - The New York Times",
-   "people": [
-    "trump",
-    "moore-wes"
-   ],
-   "pair": [
-    "moore-wes",
-    "trump"
-   ],
-   "polarity": "feud",
-   "confidence": 0.9,
-   "summary_en": "Trump and Maryland Governor Wes Moore engage in a public dispute over a shipyard.",
-   "summary_ko": "트럼프와 웨스 무어 메릴랜드 주지사가 조선소 문제를 두고 공개 설전을 벌였다.",
-   "classified": true
-  },
-  {
    "id": "sig-210fd65d",
    "date": "2026-10-06",
    "source": "CNN",
@@ -5584,26 +5664,6 @@
    "confidence": 0.75,
    "summary_en": "Senator Schmitt gains attention as a potential vice presidential pick for Vance in 2028.",
    "summary_ko": "슈미트 상원의원이 2028년 밴스 부통령 후보로 거론되며 주목받고 있습니다.",
-   "classified": true
-  },
-  {
-   "id": "sig-ec8f165c",
-   "date": "2026-09-25",
-   "source": "Fox News",
-   "url": "https://www.foxnews.com/politics/trump-usher-golden-age-american-tech-dc-bash-showcasing-powerful-new-tool",
-   "title": "Trump to usher in ‘golden age’ of American tech with DC bash showcasing powerful new tool",
-   "people": [
-    "trump",
-    "golden-jared"
-   ],
-   "pair": [
-    "golden-jared",
-    "trump"
-   ],
-   "polarity": "ally",
-   "confidence": 0.85,
-   "summary_en": "Trump hosts a 'golden age' tech event featuring Jared Golden, signaling alignment.",
-   "summary_ko": "트럼프가 '황금기' 기술 행사 주최하며 재러드 골든 등장, 연대 신호.",
    "classified": true
   },
   {
